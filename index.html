@@ -1,0 +1,3100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ニュースで学ぶ JLPT N1文法｜機内モバイルバッテリー新ルール（2026.12.29）</title>
+<style>
+  :root {
+    --washi: #faf8f3;
+    --washi-deep: #f2efe6;
+    --surface: #ffffff;
+    --surface-soft: #f7f4ec;
+    --indigo: #1b2a4a;
+    --indigo-soft: #eef2f8;
+    --vermilion: #c83e37;
+    --vermilion-soft: #fdf0ef;
+    --teal: #1e6b64;
+    --teal-soft: #eaf5f3;
+    --slate: #52607a;
+    --border: #e2dacb;
+    --border-strong: #cfc4b0;
+    --gold: #9a6714;
+    --gold-soft: #fcf5e3;
+    --radius: 16px;
+    --shadow-lg: 0 18px 44px rgba(27, 42, 74, 0.09), 0 2px 8px rgba(27, 42, 74, 0.04);
+    --shadow-sm: 0 4px 14px rgba(27, 42, 74, 0.05);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at 18% 0%, #fcfaf5 0%, var(--washi) 48%, var(--washi-deep) 100%);
+    color: var(--indigo);
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", "Noto Sans JP", "Microsoft JhengHei", sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 24px 20px 64px;
+  }
+
+  /* Editorial Header */
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .brand-stamp {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: var(--vermilion);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", Georgia, serif;
+    font-weight: 700;
+    font-size: 21px;
+    letter-spacing: 0.02em;
+    box-shadow: 0 6px 16px rgba(200, 62, 55, 0.28), inset 0 0 0 2px rgba(255, 255, 255, 0.22);
+    flex-shrink: 0;
+  }
+  .brand-kicker {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 1px;
+  }
+  .brand-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1.25;
+    color: var(--indigo);
+  }
+  .brand-sub {
+    font-size: 12.5px;
+    color: var(--slate);
+    margin-top: 2px;
+  }
+  .export-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .btn {
+    appearance: none;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--indigo);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 9px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 1px 2px rgba(27, 42, 74, 0.04);
+    transition: background 0.16s ease, border-color 0.16s ease, transform 0.1s ease, color 0.16s ease, box-shadow 0.16s ease;
+    white-space: nowrap;
+  }
+  .btn:hover { background: var(--surface-soft); border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
+  .btn:active { transform: translateY(1px); }
+  .btn-indigo {
+    background: var(--indigo);
+    color: #fff;
+    border-color: var(--indigo);
+  }
+  .btn-indigo:hover { background: #13203a; border-color: #13203a; }
+  .btn-recording {
+    background: var(--vermilion);
+    color: #fff;
+    border-color: var(--vermilion);
+    animation: pulseRec 1.2s infinite;
+  }
+  @keyframes pulseRec {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(200, 62, 55, 0.45); }
+    50% { box-shadow: 0 0 0 9px rgba(200, 62, 55, 0); }
+  }
+
+  /* Player Card */
+  .player-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    margin-bottom: 24px;
+  }
+  .stage-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #182238;
+    cursor: pointer;
+    user-select: none;
+  }
+  #boardCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .play-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: radial-gradient(circle at center, rgba(27, 42, 74, 0.16) 0%, rgba(27, 42, 74, 0.34) 100%);
+    transition: opacity 0.28s ease;
+    pointer-events: none;
+  }
+  .play-overlay.hidden { opacity: 0; }
+  .play-circle {
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    background: rgba(200, 62, 55, 0.95);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    padding-left: 5px;
+    box-shadow: 0 14px 32px rgba(200, 62, 55, 0.42), 0 0 0 6px rgba(255, 255, 255, 0.24);
+  }
+  .play-hint {
+    background: rgba(21, 31, 52, 0.86);
+    color: #faf8f3;
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+  }
+  .fallback-pill {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(21, 31, 52, 0.88);
+    color: #fde68a;
+    font-size: 11.5px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    border: 1px solid rgba(253, 230, 138, 0.25);
+    display: none;
+    pointer-events: none;
+  }
+  .fallback-pill.show { display: inline-flex; align-items: center; gap: 5px; }
+
+  /* Controls */
+  .controls {
+    padding: 14px 18px 16px;
+    background: linear-gradient(180deg, #ffffff 0%, #fcfaf6 100%);
+    border-top: 1px solid var(--border);
+  }
+  .timeline-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 11px;
+  }
+  .time-label {
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    color: var(--slate);
+    min-width: 84px;
+    font-weight: 700;
+  }
+  .scrubber {
+    position: relative;
+    flex: 1;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+  .scrubber-track {
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    background: #e8e2d5;
+    position: relative;
+    overflow: hidden;
+  }
+  .scrubber-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--teal), var(--indigo), var(--vermilion));
+    border-radius: 999px;
+    transition: width 0.12s linear;
+  }
+  .scrubber-ticks {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .scrubber-tick {
+    position: absolute;
+    top: 6px;
+    width: 2px;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 1px;
+  }
+  .cue-badge {
+    font-size: 11.5px;
+    color: var(--slate);
+    font-variant-numeric: tabular-nums;
+    min-width: 52px;
+    text-align: right;
+    font-weight: 600;
+  }
+
+  .chapter-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 13px;
+  }
+  .ch-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-soft);
+    color: var(--slate);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .ch-btn:hover { border-color: var(--vermilion); color: var(--indigo); background: #fff; }
+  .ch-btn.active {
+    background: var(--vermilion);
+    border-color: var(--vermilion);
+    color: #fff;
+    box-shadow: 0 3px 10px rgba(200, 62, 55, 0.25);
+  }
+
+  .ctrl-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .transport {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .icon-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--indigo);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    height: 36px;
+    padding: 0 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: all 0.15s ease;
+  }
+  .icon-btn:hover { background: var(--surface-soft); border-color: var(--border-strong); }
+  .icon-btn.play-main {
+    background: var(--vermilion);
+    border-color: var(--vermilion);
+    color: #fff;
+    min-width: 102px;
+    box-shadow: 0 4px 12px rgba(200, 62, 55, 0.26);
+  }
+  .icon-btn.play-main:hover { background: #b1332d; border-color: #b1332d; }
+
+  .speed-group {
+    display: inline-flex;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 2px;
+    gap: 2px;
+  }
+  .speed-btn {
+    border: none;
+    background: transparent;
+    color: var(--slate);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .speed-btn:hover { color: var(--indigo); }
+  .speed-btn.active {
+    background: var(--indigo);
+    color: #fff;
+  }
+
+  .voice-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 11px;
+    padding-top: 11px;
+    border-top: 1px dashed var(--border);
+    font-size: 12.5px;
+  }
+  .voice-label {
+    font-weight: 700;
+    color: var(--slate);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  #voiceSelect {
+    flex: 1;
+    min-width: 210px;
+    max-width: 390px;
+    height: 33px;
+    padding: 0 10px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface-soft);
+    color: var(--indigo);
+    font: inherit;
+    font-size: 12.5px;
+  }
+  .voice-tip {
+    font-size: 11.5px;
+    color: var(--gold);
+    background: var(--gold-soft);
+    border: 1px solid #ead49b;
+    padding: 3px 10px;
+    border-radius: 999px;
+    display: none;
+  }
+  .voice-tip.show { display: inline-block; }
+
+  /* Collapsible Editorial Study Notes */
+  .notes-details {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+  }
+  .notes-summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 16px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--indigo);
+    background: linear-gradient(90deg, var(--surface-soft) 0%, #fcfaf4 100%);
+    border-bottom: 1px solid transparent;
+    user-select: none;
+  }
+  .notes-details[open] .notes-summary { border-bottom-color: var(--border); }
+  .notes-summary::-webkit-details-marker { display: none; }
+  .summary-chevron {
+    font-size: 13px;
+    color: var(--slate);
+    transition: transform 0.2s ease;
+  }
+  .notes-details[open] .summary-chevron { transform: rotate(180deg); }
+  .notes-body {
+    padding: 22px;
+  }
+  .article-banner {
+    background: linear-gradient(135deg, var(--indigo-soft) 0%, #f6f8fc 100%);
+    border-left: 4px solid var(--indigo);
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+  }
+  .article-source {
+    font-size: 12px;
+    color: var(--teal);
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+  .article-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--indigo);
+    margin: 4px 0 3px;
+  }
+  .article-zh {
+    font-size: 13px;
+    color: var(--slate);
+  }
+  .grammar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    margin-bottom: 26px;
+  }
+  .g-card {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+    background: #fffdf9;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    box-shadow: 0 2px 10px rgba(27, 42, 74, 0.03);
+  }
+  .g-head {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+  }
+  .g-kanji {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2.5px solid var(--vermilion);
+    color: var(--vermilion);
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", Georgia, serif;
+    font-size: 26px;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    background: var(--vermilion-soft);
+  }
+  .g-name {
+    font-size: 17.5px;
+    font-weight: 800;
+    color: var(--indigo);
+    line-height: 1.2;
+  }
+  .g-read {
+    font-size: 12px;
+    color: var(--slate);
+  }
+  .g-pill {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--teal);
+    background: var(--teal-soft);
+    padding: 3px 10px;
+    border-radius: 6px;
+    align-self: flex-start;
+  }
+  .g-note {
+    font-size: 13px;
+    color: var(--indigo);
+  }
+  .g-ex {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--vermilion);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 13.5px;
+  }
+  .g-ex mark {
+    background: rgba(200, 62, 55, 0.12);
+    color: var(--vermilion);
+    font-weight: 800;
+    border-bottom: 2px solid var(--vermilion);
+    padding: 0 2px 1px;
+    border-radius: 3px 3px 0 0;
+  }
+  .g-ex-zh {
+    font-size: 12px;
+    color: var(--slate);
+    margin-top: 4px;
+  }
+  .g-diff {
+    font-size: 12px;
+    color: #784c0b;
+    background: var(--gold-soft);
+    border: 1px solid #ead49b;
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-weight: 600;
+  }
+
+  .section-h {
+    font-size: 15.5px;
+    font-weight: 800;
+    color: var(--indigo);
+    margin: 0 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .transcript-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .t-row {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: 10px;
+    padding: 10px 13px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+    text-align: left;
+  }
+  .t-row:hover { border-color: var(--teal); background: var(--surface-soft); }
+  .t-row.active {
+    border-color: var(--vermilion);
+    background: var(--vermilion-soft);
+  }
+  .t-meta {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--slate);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .t-jp { font-size: 14px; font-weight: 600; color: var(--indigo); }
+  .t-zh { font-size: 12.5px; color: var(--slate); margin-top: 2px; }
+
+  /* Mobile-First Live Reading Card (Synced with Audio) */
+  .mobile-live-card {
+    display: none;
+    padding: 16px 18px 18px;
+    background: linear-gradient(180deg, #fffdf9 0%, #faf6ee 100%);
+    border-top: 1px solid var(--border);
+  }
+  .mobile-live-card.force-show { display: block; }
+  .ml-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .ml-chapter {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--vermilion);
+    background: var(--vermilion-soft);
+    border: 1px solid rgba(200, 62, 55, 0.22);
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  .ml-tools {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .ml-chip-btn {
+    appearance: none;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--indigo);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    min-height: 32px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .ml-chip-btn:active { transform: scale(0.97); }
+  .ml-speech-box {
+    background: var(--indigo);
+    color: #faf8f3;
+    border-radius: 14px;
+    padding: 15px 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 8px 20px rgba(27, 42, 74, 0.14);
+  }
+  .ml-jp {
+    font-size: var(--ml-jp-size, 19px);
+    font-weight: 700;
+    line-height: 1.55;
+    letter-spacing: 0.02em;
+    color: #faf8f3;
+  }
+  .ml-zh {
+    font-size: var(--ml-zh-size, 14.5px);
+    line-height: 1.5;
+    color: #cbd5e6;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .ml-focus {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .ml-focus.empty { display: none; }
+  .ml-focus-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .ml-kanji-seal {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 2.5px solid var(--vermilion);
+    background: var(--vermilion-soft);
+    color: var(--vermilion);
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", Georgia, serif;
+    font-size: 25px;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .ml-focus-title {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--indigo);
+    line-height: 1.25;
+  }
+  .ml-focus-sub {
+    font-size: 12.5px;
+    color: var(--slate);
+    margin-top: 2px;
+  }
+  .ml-focus-ex {
+    background: var(--surface-soft);
+    border-left: 3px solid var(--vermilion);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: var(--ml-ex-size, 15.5px);
+    line-height: 1.55;
+    color: var(--indigo);
+  }
+  .ml-focus-ex mark {
+    background: rgba(200, 62, 55, 0.14);
+    color: var(--vermilion);
+    font-weight: 800;
+    border-bottom: 2px solid var(--vermilion);
+    padding: 0 2px;
+    border-radius: 3px 3px 0 0;
+  }
+  .ml-focus-ex-zh {
+    font-size: 13px;
+    color: var(--slate);
+    margin-top: 4px;
+  }
+  .stage-wrap.mobile-collapsed { display: none; }
+
+  /* Sticky Bottom One-Thumb Commuter Dock (Mobile) */
+  .mobile-dock {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    background: rgba(250, 248, 243, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border-strong);
+    box-shadow: 0 -6px 24px rgba(27, 42, 74, 0.12);
+    padding: 8px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+  .mobile-dock-inner {
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .dock-btn {
+    appearance: none;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--indigo);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 12px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  .dock-btn.play {
+    flex: 1;
+    background: var(--vermilion);
+    border-color: var(--vermilion);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(200, 62, 55, 0.28);
+  }
+  .dock-meta {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--slate);
+    font-variant-numeric: tabular-nums;
+    min-width: 44px;
+    text-align: center;
+  }
+
+  @media (max-width: 768px) {
+    .page {
+      padding: 12px 12px calc(92px + env(safe-area-inset-bottom, 0px));
+    }
+    .topbar {
+      gap: 10px;
+      margin-bottom: 12px;
+      padding-bottom: 12px;
+    }
+    .brand-stamp {
+      width: 40px;
+      height: 40px;
+      font-size: 18px;
+    }
+    .brand-title { font-size: 17px; }
+    .brand-sub { font-size: 12px; }
+    .export-actions {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    #btnReaderMode { display: none; }
+    .export-actions .btn {
+      justify-content: center;
+      min-height: 42px;
+      font-size: 12.5px;
+      padding: 8px 10px;
+    }
+    .play-circle {
+      width: 60px;
+      height: 60px;
+      font-size: 22px;
+    }
+    .play-hint {
+      font-size: 12px;
+      padding: 5px 12px;
+    }
+    .mobile-live-card { display: block; }
+    .mobile-dock { display: block; }
+    .controls { padding: 12px 12px 14px; }
+    .chapter-strip {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+    .chapter-strip::-webkit-scrollbar { display: none; }
+    .ch-btn {
+      flex-shrink: 0;
+      min-height: 36px;
+      padding: 6px 13px;
+      font-size: 12.5px;
+    }
+    .ctrl-bar {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+    }
+    .transport {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 6px;
+    }
+    .icon-btn {
+      min-height: 44px;
+      padding: 0 8px;
+      font-size: 14px;
+    }
+    .speed-group {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      width: 100%;
+    }
+    .speed-btn {
+      min-height: 38px;
+      padding: 6px 4px;
+      font-size: 11.5px;
+      text-align: center;
+    }
+    .voice-row {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    #voiceSelect {
+      width: 100%;
+      max-width: none;
+      min-width: 0;
+      height: 42px;
+      font-size: 16px; /* Prevents iOS Safari auto-zoom */
+    }
+    .notes-summary {
+      padding: 14px 16px;
+      font-size: 15px;
+    }
+    .notes-body { padding: 14px; }
+    .grammar-grid {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .g-card { padding: 14px; }
+    .g-name { font-size: 17px; }
+    .g-note, .g-ex { font-size: 14.5px; }
+    .t-row {
+      grid-template-columns: 46px 1fr;
+      padding: 12px;
+      gap: 8px;
+    }
+    .t-jp { font-size: 15.5px; line-height: 1.55; }
+    .t-zh { font-size: 13.5px; }
+    .section-h {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-stamp">N1</div>
+      <div>
+        <div class="brand-kicker">JAPANESE EDITORIAL STUDIO</div>
+        <h1 class="brand-title">ニュースで学ぶ JLPT N1文法</h1>
+        <div class="brand-sub">機内モバイルバッテリー新ルール（2026.12.29）｜N2 → N1 漢字イメージ講義</div>
+      </div>
+    </div>
+    <div class="export-actions">
+      <button type="button" class="btn" id="btnReaderMode" title="切換大字同步閱讀卡片">📱 大字閱讀模式</button>
+      <button type="button" class="btn btn-indigo" id="btnDownloadHtml">⬇ 下載離線網頁版 (.html)</button>
+      <button type="button" class="btn" id="btnRecordWebm">⬇ 錄製影片 (.webm)</button>
+    </div>
+  </header>
+
+  <section class="player-card" aria-label="JLPT N1 Editorial Motion Lecture Player">
+    <div class="stage-wrap" id="stageWrap" title="クリックで再生 / 一時停止">
+      <canvas id="boardCanvas" width="1280" height="720"></canvas>
+      <div class="play-overlay" id="playOverlay">
+        <div class="play-circle">▶</div>
+        <div class="play-hint">クリックして講義を再生（N2→N1推奨 0.95x）</div>
+      </div>
+      <div class="fallback-pill" id="fallbackPill">🔇 字幕自動再生モード（音声はブラウザでお聞きください）</div>
+    </div>
+
+    <div class="mobile-live-card" id="mobileLiveCard" aria-live="polite">
+      <div class="ml-header">
+        <span class="ml-chapter" id="mlChapter">導入・今日のニュース</span>
+        <div class="ml-tools">
+          <button type="button" class="ml-chip-btn" id="btnFontCycle" title="文字サイズ切替">文字: 中</button>
+          <button type="button" class="ml-chip-btn" id="btnToggleStage" title="白板画面の表示切替">🎬 白板收合</button>
+        </div>
+      </div>
+      <div class="ml-speech-box">
+        <div class="ml-jp" id="mlJp"></div>
+        <div class="ml-zh" id="mlZh"></div>
+      </div>
+      <div class="ml-focus empty" id="mlFocus"></div>
+    </div>
+
+    <div class="controls">
+      <div class="timeline-row">
+        <span class="time-label" id="timeLabel">0:00 / 2:30</span>
+        <div class="scrubber" id="scrubber" role="slider" aria-label="再生位置">
+          <div class="scrubber-track">
+            <div class="scrubber-fill" id="scrubberFill"></div>
+          </div>
+          <div class="scrubber-ticks" id="scrubberTicks"></div>
+        </div>
+        <span class="cue-badge" id="cueBadge">1 / 23</span>
+      </div>
+
+      <div class="chapter-strip" id="chapterStrip"></div>
+
+      <div class="ctrl-bar">
+        <div class="transport">
+          <button type="button" class="icon-btn play-main" id="btnPlay">▶ 再生</button>
+          <button type="button" class="icon-btn" id="btnPrev" title="前のセリフ">⏮</button>
+          <button type="button" class="icon-btn" id="btnNext" title="次のセリフ">⏭</button>
+          <button type="button" class="icon-btn" id="btnRestart" title="最初から">↺</button>
+        </div>
+
+        <div class="speed-group" role="group" aria-label="再生速度">
+          <button type="button" class="speed-btn" data-rate="0.85">0.85x じっくり</button>
+          <button type="button" class="speed-btn active" data-rate="0.95">0.95x N2→N1推奨</button>
+          <button type="button" class="speed-btn" data-rate="1.05">1.05x ネイティブ寄り</button>
+        </div>
+      </div>
+
+      <div class="voice-row">
+        <label class="voice-label" for="voiceSelect">🎙 日本語音声:</label>
+        <select id="voiceSelect" aria-label="日本語音声を選択">
+          <option value="">音声を読み込み中...</option>
+        </select>
+        <button type="button" class="ml-chip-btn" id="btnTestVoice" title="測試手機日語發音">🔊 測試聲音</button>
+        <span class="voice-tip" id="voiceTip">💡 若無聲音：iPhone 請關閉靜音鍵並以 Safari 開啟；Android 請以 Chrome/Edge 開啟並確認已安裝日語語音</span>
+      </div>
+    </div>
+  </section>
+
+  <details class="notes-details" open>
+    <summary class="notes-summary">
+      <span>📖 講義ノート・例文一覧（漢字イメージ・接続・全文スクリプト）</span>
+      <span class="summary-chevron">▼</span>
+    </summary>
+    <div class="notes-body">
+      <div class="article-banner">
+        <div class="article-source">TRAICY（トライシー） / 定期航空協会（2026-12-28 配信）</div>
+        <div class="article-title">定期航空協会、機内のモバイルバッテリー取り扱いを統一　2027年1月から100Wh以下に</div>
+        <div class="article-zh">定期航空協會統一機上行動電源規範，2027年1月起上限降至100Wh以下</div>
+      </div>
+
+      <h2 class="section-h">今日のN1文法 4選（漢字一字で整理）</h2>
+      <div class="grammar-grid" id="grammarGrid"></div>
+
+      <h2 class="section-h">
+        <span>全文スクリプト（クリックでその場面から再生）</span>
+        <span style="font-size:12px;font-weight:600;color:var(--slate);">全23キュー・100%日本語ナレーション</span>
+      </h2>
+      <div class="transcript-list" id="transcriptList"></div>
+    </div>
+  </details>
+</div>
+
+<nav class="mobile-dock" id="mobileDock" aria-label="スマホ用ミニコントローラー">
+  <div class="mobile-dock-inner">
+    <button type="button" class="dock-btn" id="dockPrev" aria-label="前のセリフ">⏮</button>
+    <button type="button" class="dock-btn play" id="dockPlay">▶ 再生</button>
+    <button type="button" class="dock-btn" id="dockNext" aria-label="次のセリフ">⏭</button>
+    <button type="button" class="dock-btn" id="dockSpeed" title="速度切替">0.95x</button>
+    <span class="dock-meta" id="dockCue">1/23</span>
+  </div>
+</nav>
+
+<script>
+(function () {
+  "use strict";
+
+  const SCRIPT_DATA = {
+    "meta": {
+      "title": "ニュースで学ぶ JLPT N1文法",
+      "subtitle": "機内モバイルバッテリー新ルール（2026.12.29）",
+      "source": "TRAICY（トライシー） / 定期航空協会（2026-12-28 配信）",
+      "articleTitle": "定期航空協会、機内のモバイルバッテリー取り扱いを統一",
+      "targetLevel": "N2 → N1",
+      "defaultRate": 0.95,
+      "estimatedDurationSec": 150,
+      "chapters": [
+        { "ch": 0, "title": "導入・今日のニュース", "kanji": "" },
+        { "ch": 1, "title": "① 〜を受け【受】", "kanji": "受" },
+        { "ch": 2, "title": "② 〜に伴い【伴】", "kanji": "伴" },
+        { "ch": 3, "title": "③ 〜に際し【際】", "kanji": "際" },
+        { "ch": 4, "title": "④ 〜にあたり【当】", "kanji": "当" },
+        { "ch": 5, "title": "まとめ・復習", "kanji": "" }
+      ]
+    },
+    "cues": [
+      {
+        "id": 1, "ch": 0, "chTitle": "導入・今日のニュース", "layer": 1,
+        "kanji": "", "kanjiNote": "", "grammar": "", "reading": "", "conn": "", "nuance": "",
+        "example": "定期航空協会、機内のモバイルバッテリー取り扱いを統一（2027年1月〜100Wh以下に）",
+        "exKey": "取り扱いを統一",
+        "exZh": "定期航空協會統一機上行動電源規範（2027年1月起降至100Wh以下）",
+        "diff": "",
+        "jp": "皆さん、こんにちは。今日も最新のニュースを使って、N1文法をわかりやすく学んでいきましょう。",
+        "zh": "大家好！今天也用最新新聞，一起輕鬆學 N1 文法吧。",
+        "tone": "warm", "rateOffset": 0.02, "pitchOffset": 0.04, "pauseAfterMs": 480
+      },
+      {
+        "id": 2, "ch": 0, "chTitle": "導入・今日のニュース", "layer": 2,
+        "kanji": "", "kanjiNote": "",
+        "grammar": "今日の4文法：受・伴・際・当",
+        "reading": "を受け ／ に伴い ／ に際し ／ にあたり",
+        "conn": "漢字一字のイメージで整理",
+        "nuance": "N2からN1へステップアップする重要表現を、一つずつ丁寧に確認します",
+        "example": "定期航空協会、機内のモバイルバッテリー取り扱いを統一（2027年1月〜100Wh以下に）",
+        "exKey": "取り扱いを統一",
+        "exZh": "TRAICY（トライシー） / 定期航空協会（2026-12-28 配信）",
+        "diff": "",
+        "jp": "今日のテーマは、機内モバイルバッテリーの新ルールです。記事に出てくる四つの文法を、漢字一字から整理しますよ。",
+        "zh": "今天主題是機上行動電源新規，用四個漢字拆解四個文法喔。",
+        "tone": "explain", "rateOffset": 0.0, "pitchOffset": 0.01, "pauseAfterMs": 720
+      },
+      {
+        "id": 3, "ch": 1, "chTitle": "① 〜を受け【受】", "layer": 1,
+        "kanji": "受", "kanjiNote": "差し出された出来事や要請を直接受け止める",
+        "grammar": "", "reading": "", "conn": "", "nuance": "",
+        "example": "", "exKey": "", "exZh": "", "diff": "",
+        "jp": "まず一つ目は、「うけとめる」の「受」という漢字を使う、「を受け」です。差し出されたものを、しっかり受け止めるイメージですね。",
+        "zh": "第一個是使用「承接」之「受」字的「を受け」，代表確實接住。",
+        "tone": "explain", "rateOffset": -0.02, "pitchOffset": 0.01, "pauseAfterMs": 480
+      },
+      {
+        "id": 4, "ch": 1, "chTitle": "① 〜を受け【受】", "layer": 2,
+        "kanji": "受", "kanjiNote": "差し出された出来事や要請を直接受け止める",
+        "grammar": "〜を受け", "reading": "〜をうけ ／ 〜をうけて", "conn": "名詞 ＋ を受け（て）",
+        "nuance": "出来事・要請を直接のきっかけとして次の対応をとる",
+        "example": "", "exKey": "", "exZh": "", "diff": "",
+        "jp": "名詞の後ろにつけて、ある出来事や要請をきっかけに、次の対応や判断を行う時に使う硬い表現です。",
+        "zh": "接在名詞後，表示承接某事件或要求，進而採取後續應對。",
+        "tone": "explain", "rateOffset": 0.0, "pitchOffset": -0.02, "pauseAfterMs": 520
+      },
+      {
+        "id": 5, "ch": 1, "chTitle": "① 〜を受け【受】", "layer": 3,
+        "kanji": "受", "kanjiNote": "差し出された出来事や要請を直接受け止める",
+        "grammar": "〜を受け", "reading": "〜をうけ ／ 〜をうけて", "conn": "名詞 ＋ を受け（て）",
+        "nuance": "出来事・要請を直接のきっかけとして次の対応をとる",
+        "example": "国内外での発煙・発火事例を受け、機内持ち込みルールが厳格化された。",
+        "exKey": "事例を受け",
+        "exZh": "因應國內外冒煙起火案例，機上攜帶規定轉趨嚴格。",
+        "diff": "",
+        "jp": "実際の記事を見てみましょう。国内外での発煙や発火の事例を受け、機内持ち込みルールが厳格化された。",
+        "zh": "看新聞句子：「因應國內外冒煙起火案例，機上攜帶規定轉趨嚴格。」",
+        "tone": "example", "rateOffset": -0.05, "pitchOffset": -0.01, "pauseAfterMs": 720
+      },
+      {
+        "id": 6, "ch": 1, "chTitle": "① 〜を受け【受】", "layer": 4,
+        "kanji": "受", "kanjiNote": "差し出された出来事や要請を直接受け止める",
+        "grammar": "〜を受け", "reading": "〜をうけ ／ 〜をうけて", "conn": "名詞 ＋ を受け（て）",
+        "nuance": "出来事・要請を直接のきっかけとして次の対応をとる",
+        "example": "国内外での発煙・発火事例を受け、機内持ち込みルールが厳格化された。",
+        "exKey": "事例を受け",
+        "exZh": "因應國內外冒煙起火案例，機上攜帶規定轉趨嚴格。",
+        "diff": "",
+        "jp": "発火事故という現実を正面から受け止めたからこそ、ルールを厳しくした、という流れがよく見えますよね。",
+        "zh": "正因正視起火事故的現實，才進而收緊規定，脈絡很清楚吧。",
+        "tone": "warm", "rateOffset": 0.02, "pitchOffset": 0.02, "pauseAfterMs": 460
+      },
+      {
+        "id": 7, "ch": 1, "chTitle": "① 〜を受け【受】", "layer": 4,
+        "kanji": "受", "kanjiNote": "差し出された出来事や要請を直接受け止める",
+        "grammar": "〜を受け", "reading": "〜をうけ ／ 〜をうけて", "conn": "名詞 ＋ を受け（て）",
+        "nuance": "出来事・要請を直接のきっかけとして次の対応をとる",
+        "example": "国内外での発煙・発火事例を受け、機内持ち込みルールが厳格化された。",
+        "exKey": "事例を受け",
+        "exZh": "因應國內外冒煙起火案例，機上攜帶規定轉趨嚴格。",
+        "diff": "",
+        "jp": "では、声に出して読んでみましょう。発火事例を受け、ルールが厳格化された。",
+        "zh": "請跟著唸一次：「発火事例を受け、ルールが厳格化された。」",
+        "tone": "emphasis", "rateOffset": -0.06, "pitchOffset": 0.01, "pauseAfterMs": 820
+      },
+      {
+        "id": 8, "ch": 2, "chTitle": "② 〜に伴い【伴】", "layer": 1,
+        "kanji": "伴", "kanjiNote": "人のそばに並んで一緒に歩く＝変化と連動",
+        "grammar": "", "reading": "", "conn": "", "nuance": "",
+        "example": "", "exKey": "", "exZh": "", "diff": "",
+        "jp": "続いて二つ目は、「ともなう」の「伴」という漢字。人のそばに並んで、一緒に歩いていく姿を表します。",
+        "zh": "第二個是「伴隨」的「伴」字，描繪並肩同行的畫面。",
+        "tone": "explain", "rateOffset": -0.02, "pitchOffset": 0.01, "pauseAfterMs": 480
+      },
+      {
+        "id": 9, "ch": 2, "chTitle": "② 〜に伴い【伴】", "layer": 2,
+        "kanji": "伴", "kanjiNote": "人のそばに並んで一緒に歩く＝変化と連動",
+        "grammar": "〜に伴い", "reading": "〜にともない", "conn": "名詞・動詞辞書形 ＋ に伴い（に伴って）",
+        "nuance": "ある変化や改定とセットで、別の動きも同時に起きる",
+        "example": "", "exKey": "", "exZh": "", "diff": "",
+        "jp": "名詞や動詞の辞書形につけて、ある変化や改定と連動して、別の動きも同時に起きることを伝えます。",
+        "zh": "接名詞或辭書形，表示隨著某變化改定，另一變化同步發生。",
+        "tone": "explain", "rateOffset": 0.0, "pitchOffset": -0.02, "pauseAfterMs": 500
+      },
+      {
+        "id": 10, "ch": 2, "chTitle": "② 〜に伴い【伴】", "layer": 3,
+        "kanji": "伴", "kanjiNote": "人のそばに並んで一緒に歩く＝変化と連動",
+        "grammar": "〜に伴い", "reading": "〜にともない", "conn": "名詞・動詞辞書形 ＋ に伴い（に伴って）",
+        "nuance": "ある変化や改定とセットで、別の動きも同時に起きる",
+        "example": "IATAの危険物規則の改定に伴い、容量上限が100Wh以下に統一される。",
+        "exKey": "改定に伴い",
+        "exZh": "伴隨IATA規則修訂，容量上限統一為100Wh以下。",
+        "diff": "",
+        "jp": "例文を聞いてみましょう。国際航空運送協会の規則改定に伴い、容量の上限が100ワットアワー以下に統一される。",
+        "zh": "來聽例句：「伴隨IATA規則修訂，容量上限統一為100Wh以下。」",
+        "tone": "example", "rateOffset": -0.05, "pitchOffset": -0.01, "pauseAfterMs": 720
+      },
+      {
+        "id": 11, "ch": 2, "chTitle": "② 〜に伴い【伴】", "layer": 4,
+        "kanji": "伴", "kanjiNote": "人のそばに並んで一緒に歩く＝変化と連動",
+        "grammar": "〜に伴い", "reading": "〜にともない", "conn": "名詞・動詞辞書形 ＋ に伴い（に伴って）",
+        "nuance": "ある変化や改定とセットで、別の動きも同時に起きる",
+        "example": "IATAの危険物規則の改定に伴い、容量上限が100Wh以下に統一される。",
+        "exKey": "改定に伴い",
+        "exZh": "伴隨IATA規則修訂，容量上限統一為100Wh以下。",
+        "diff": "を受け＝出来事を受け止めた反応（前後） ／ に伴い＝変化と同時連動（並走）",
+        "jp": "ここで、少し立ち止まって考えてみましょう。さっきの「を受け」とは、どこが違うでしょうか。",
+        "zh": "這裡停下來想一想，它跟剛剛的「を受け」有什麼差別呢？",
+        "tone": "warm", "rateOffset": 0.02, "pitchOffset": 0.04, "pauseAfterMs": 650
+      },
+      {
+        "id": 12, "ch": 2, "chTitle": "② 〜に伴い【伴】", "layer": 4,
+        "kanji": "伴", "kanjiNote": "人のそばに並んで一緒に歩く＝変化と連動",
+        "grammar": "〜に伴い", "reading": "〜にともない", "conn": "名詞・動詞辞書形 ＋ に伴い（に伴って）",
+        "nuance": "ある変化や改定とセットで、別の動きも同時に起きる",
+        "example": "IATAの危険物規則の改定に伴い、容量上限が100Wh以下に統一される。",
+        "exKey": "改定に伴い",
+        "exZh": "伴隨IATA規則修訂，容量上限統一為100Wh以下。",
+        "diff": "を受け＝出来事を受け止めた反応（前後） ／ に伴い＝変化と同時連動（並走）",
+        "jp": "出来事を受け止める反応が「を受け」、変化と並んで一緒に動くのが「に伴い」。前後か、並走かで区別しましょう。",
+        "zh": "承接反應是「を受け」，並肩連動是「に伴い」，看前後還是同步。",
+        "tone": "emphasis", "rateOffset": -0.03, "pitchOffset": 0.01, "pauseAfterMs": 800
+      },
+      {
+        "id": 13, "ch": 3, "chTitle": "③ 〜に際し【際】", "layer": 1,
+        "kanji": "際", "kanjiNote": "境界線や「きわ」＝ちょうどその節目の場面",
+        "grammar": "", "reading": "", "conn": "", "nuance": "",
+        "example": "", "exKey": "", "exZh": "", "diff": "",
+        "jp": "さあ、三つ目は「際」という漢字です。訓読みは「きわ」。ちょうどその境界線や、節目の場面を指します。",
+        "zh": "第三個是「際」字，訓讀「きわ」，指的就是那個交界與節點。",
+        "tone": "explain", "rateOffset": -0.02, "pitchOffset": 0.0, "pauseAfterMs": 480
+      },
+      {
+        "id": 14, "ch": 3, "chTitle": "③ 〜に際し【際】", "layer": 2,
+        "kanji": "際", "kanjiNote": "境界線や「きわ」＝ちょうどその節目の場面",
+        "grammar": "〜に際し", "reading": "〜にさいし ／ 〜にさいして", "conn": "名詞・動詞辞書形 ＋ に際し（て）",
+        "nuance": "特別な手続きや行動を行う、そのタイミングを客観的に表す",
+        "example": "", "exKey": "", "exZh": "", "diff": "",
+        "jp": "名詞や動詞の辞書形につけて、特別な手続きや行動をする、まさにそのタイミングを客観的に示します。",
+        "zh": "接名詞或辭書形，客觀指出進行特別手續或行動的當下時機。",
+        "tone": "explain", "rateOffset": 0.0, "pitchOffset": -0.02, "pauseAfterMs": 500
+      },
+      {
+        "id": 15, "ch": 3, "chTitle": "③ 〜に際し【際】", "layer": 3,
+        "kanji": "際", "kanjiNote": "境界線や「きわ」＝ちょうどその節目の場面",
+        "grammar": "〜に際し", "reading": "〜にさいし ／ 〜にさいして", "conn": "名詞・動詞辞書形 ＋ に際し（て）",
+        "nuance": "特別な手続きや行動を行う、そのタイミングを客観的に表す",
+        "example": "年末年始の搭乗に際し、モバイルバッテリーの容量確認が呼びかけられている。",
+        "exKey": "搭乗に際し",
+        "exZh": "於年底年初搭機之際，當局呼籲事先確認電池容量。",
+        "diff": "",
+        "jp": "ニュースではこう使えます。年末年始の搭乗に際し、バッテリー容量の事前確認が呼びかけられている。",
+        "zh": "新聞用法：「於年底年初搭機之際，當局呼籲事先確認電池容量。」",
+        "tone": "example", "rateOffset": -0.05, "pitchOffset": -0.01, "pauseAfterMs": 720
+      },
+      {
+        "id": 16, "ch": 3, "chTitle": "③ 〜に際し【際】", "layer": 4,
+        "kanji": "際", "kanjiNote": "境界線や「きわ」＝ちょうどその節目の場面",
+        "grammar": "〜に際し", "reading": "〜にさいし ／ 〜にさいして", "conn": "名詞・動詞辞書形 ＋ に際し（て）",
+        "nuance": "特別な手続きや行動を行う、そのタイミングを客観的に表す",
+        "example": "年末年始の搭乗に際し、モバイルバッテリーの容量確認が呼びかけられている。",
+        "exKey": "搭乗に際し",
+        "exZh": "於年底年初搭機之際，當局呼籲事先確認電池容量。",
+        "diff": "",
+        "jp": "中立的な書き言葉なので、お祝いにも緊急時にも使えますよ。では一緒に。搭乗に際し、確認する。",
+        "zh": "它是中性的書面語，喜事緊急皆可用。一起唸：「搭乗に際し」。",
+        "tone": "emphasis", "rateOffset": -0.04, "pitchOffset": 0.02, "pauseAfterMs": 820
+      },
+      {
+        "id": 17, "ch": 4, "chTitle": "④ 〜にあたり【当】", "layer": 1,
+        "kanji": "当", "kanjiNote": "大事な目標に正面から向き合う（直前・準備）",
+        "grammar": "", "reading": "", "conn": "", "nuance": "",
+        "example": "", "exKey": "", "exZh": "", "diff": "",
+        "jp": "いよいよ最後、四つ目は「あたる」の「当」という漢字。大事な目標に、正面から向き合う姿です。",
+        "zh": "最後第四個是「當」字，描繪正面迎向重要目標的姿態。",
+        "tone": "explain", "rateOffset": -0.02, "pitchOffset": 0.01, "pauseAfterMs": 480
+      },
+      {
+        "id": 18, "ch": 4, "chTitle": "④ 〜にあたり【当】", "layer": 2,
+        "kanji": "当", "kanjiNote": "大事な目標に正面から向き合う（直前・準備）",
+        "grammar": "〜にあたり", "reading": "〜にあたり ／ 〜にあたって", "conn": "名詞・動詞辞書形 ＋ にあたり（にあたって）",
+        "nuance": "新制度の開始や重要行事の直前に、準備・方針を示す",
+        "example": "", "exKey": "", "exZh": "", "diff": "",
+        "jp": "新しい制度の開始や、重要な行事の直前に立って、事前の準備や方針を伝えるときに使います。",
+        "zh": "用於新制度上路或重要活動前夕，說明事前準備與方針。",
+        "tone": "explain", "rateOffset": 0.0, "pitchOffset": -0.02, "pauseAfterMs": 500
+      },
+      {
+        "id": 19, "ch": 4, "chTitle": "④ 〜にあたり【当】", "layer": 3,
+        "kanji": "当", "kanjiNote": "大事な目標に正面から向き合う（直前・準備）",
+        "grammar": "〜にあたり", "reading": "〜にあたり ／ 〜にあたって", "conn": "名詞・動詞辞書形 ＋ にあたり（にあたって）",
+        "nuance": "新制度の開始や重要行事の直前に、準備・方針を示す",
+        "example": "新ルールの適用にあたり、定期航空協会は加盟各社で共通基準を案内している。",
+        "exKey": "適用にあたり",
+        "exZh": "於適用新規前夕，定期航空協會統一公告共通標準。",
+        "diff": "",
+        "jp": "例文を見てみましょう。新ルールの適用にあたり、定期航空協会は加盟各社で共通基準を案内している。",
+        "zh": "來看例句：「於適用新規前夕，定期航空協會統一公告共通標準。」",
+        "tone": "example", "rateOffset": -0.05, "pitchOffset": -0.01, "pauseAfterMs": 740
+      },
+      {
+        "id": 20, "ch": 4, "chTitle": "④ 〜にあたり【当】", "layer": 4,
+        "kanji": "当", "kanjiNote": "大事な目標に正面から向き合う（直前・準備）",
+        "grammar": "〜にあたり", "reading": "〜にあたり ／ 〜にあたって", "conn": "名詞・動詞辞書形 ＋ にあたり（にあたって）",
+        "nuance": "新制度の開始や重要行事の直前に、準備・方針を示す",
+        "example": "新ルールの適用にあたり、定期航空協会は加盟各社で共通基準を案内している。",
+        "exKey": "適用にあたり",
+        "exZh": "於適用新規前夕，定期航空協會統一公告共通標準。",
+        "diff": "に際し＝客観的な節目・場面（緊急も可） ／ にあたり＝前向きな直前準備",
+        "jp": "客観的な場面が「に際し」、前向きな準備が「にあたり」。事故など悪いことには「にあたり」を使わないのがポイントです。",
+        "zh": "客觀場面用「に際し」，正向準備用「にあたり」，壞事不可用後者。",
+        "tone": "emphasis", "rateOffset": -0.03, "pitchOffset": 0.02, "pauseAfterMs": 780
+      },
+      {
+        "id": 21, "ch": 5, "chTitle": "まとめ・復習", "layer": 1,
+        "kanji": "受・伴", "kanjiNote": "を受け＝受け止めた反応 ／ に伴い＝変化と並走",
+        "grammar": "ペア①：直接の契機 vs 同時連動", "reading": "〜を受け ／ 〜に伴い",
+        "conn": "", "nuance": "前の出来事への反応か、変化と並んで同時に起きる連動なのかを見極めよう",
+        "example": "", "exKey": "", "exZh": "",
+        "diff": "を受け＝直接の契機・反応（前後） ／ に伴い＝変化と同時連動（並走）",
+        "jp": "では最後に、今日の四つを復習しましょう。受け止める反応が「を受け」、変化の並走が「に伴い」。",
+        "zh": "最後複習四個文法：承接反應「を受け」，同步連動「に伴い」。",
+        "tone": "recap", "rateOffset": -0.02, "pitchOffset": 0.01, "pauseAfterMs": 580
+      },
+      {
+        "id": 22, "ch": 5, "chTitle": "まとめ・復習", "layer": 2,
+        "kanji": "際・当", "kanjiNote": "に際し＝客観的な節目 ／ にあたり＝前向きな準備",
+        "grammar": "ペア②：客観的な場面 vs 直前の準備", "reading": "〜に際し ／ 〜にあたり",
+        "conn": "", "nuance": "中立的なタイミングなのか、重要事へ正面から向き合う直前準備なのかで区別しよう",
+        "example": "", "exKey": "", "exZh": "",
+        "diff": "に際し＝客観的な節目・場面 ／ にあたり＝前向きな直前準備",
+        "jp": "そして、客観的な節目が「に際し」、前向きな直前準備が「にあたり」。漢字一字で、きれいに区別できますね。",
+        "zh": "客觀節點「に際し」，正向準備「にあたり」，一字清楚區分！",
+        "tone": "recap", "rateOffset": -0.02, "pitchOffset": 0.02, "pauseAfterMs": 640
+      },
+      {
+        "id": 23, "ch": 5, "chTitle": "まとめ・復習", "layer": 3,
+        "kanji": "", "kanjiNote": "",
+        "grammar": "お疲れ様でした！", "reading": "今日も一歩、N1合格へ",
+        "conn": "", "nuance": "下の講義ノートで例文・接続・漢字イメージを復習できます",
+        "example": "", "exKey": "", "exZh": "", "diff": "",
+        "jp": "年末年始のフライトでも、ぜひ思い出してみてくださいね。今日も最後まで、お疲れ様でした！",
+        "zh": "年底年初搭機時也不妨回想看看喔。今天聽到最後，辛苦了！",
+        "tone": "warm", "rateOffset": 0.01, "pitchOffset": 0.04, "pauseAfterMs": 850
+      }
+    ]
+  };
+
+  const CUES = SCRIPT_DATA.cues;
+  const CHAPTERS = SCRIPT_DATA.meta.chapters;
+
+  // DOM refs
+  const canvas = document.getElementById("boardCanvas");
+  const ctx = canvas.getContext("2d");
+  const stageWrap = document.getElementById("stageWrap");
+  const playOverlay = document.getElementById("playOverlay");
+  const fallbackPill = document.getElementById("fallbackPill");
+  const btnPlay = document.getElementById("btnPlay");
+  const btnPrev = document.getElementById("btnPrev");
+  const btnNext = document.getElementById("btnNext");
+  const btnRestart = document.getElementById("btnRestart");
+  const scrubber = document.getElementById("scrubber");
+  const scrubberFill = document.getElementById("scrubberFill");
+  const scrubberTicks = document.getElementById("scrubberTicks");
+  const timeLabel = document.getElementById("timeLabel");
+  const cueBadge = document.getElementById("cueBadge");
+  const chapterStrip = document.getElementById("chapterStrip");
+  const voiceSelect = document.getElementById("voiceSelect");
+  const voiceTip = document.getElementById("voiceTip");
+  const btnTestVoice = document.getElementById("btnTestVoice");
+  const btnDownloadHtml = document.getElementById("btnDownloadHtml");
+  const btnRecordWebm = document.getElementById("btnRecordWebm");
+  const grammarGrid = document.getElementById("grammarGrid");
+  const transcriptList = document.getElementById("transcriptList");
+  const speedBtns = Array.from(document.querySelectorAll(".speed-btn"));
+
+  // Playback & Smooth Transition State
+  let currentIdx = 0;
+  let isPlaying = false;
+  let isSpeaking = false;
+  let fallbackMode = false;
+  let baseRate = SCRIPT_DATA.meta.defaultRate || 0.95;
+  let selectedVoice = null;
+  let jaVoices = [];
+  let cueStartTime = performance.now();
+  let lastCh = -1;
+  let chEnterTime = performance.now();
+  let layerEnterTimes = { 1: 0, 2: 0, 3: 0, 4: 0 };
+  let lastLayer = 0;
+
+  // Departing scene cache for cross-dissolve + parallax glide
+  let departingCue = null;
+  let departingLayerTimes = null;
+  let transitionStart = -9999;
+  let transitionDir = 1;
+  const TRANSITION_MS = 520;
+
+  let pauseTimer = null;
+  let watchdogTimer = null;
+  let fallbackTimer = null;
+  let speakDelayTimer = null;
+  let keepAliveTimer = null;
+  let activeUtterance = null;
+  let audioCtx = null;
+  let playToken = 0;
+
+  // Unlock mobile audio session synchronously on user gesture (iOS Safari / Android Chrome)
+  function unlockMobileAudio() {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) {
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+      }
+    } catch (e) {}
+    if ("speechSynthesis" in window) {
+      try { window.speechSynthesis.resume(); } catch (e) {}
+    }
+  }
+
+  // Recording state
+  let mediaRecorder = null;
+  let recordedChunks = [];
+  let isRecording = false;
+
+  // Math & Easing Helpers
+  function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
+  function easeOutCubic(t) { t = clamp(t, 0, 1); return 1 - Math.pow(1 - t, 3); }
+  function easeOutQuart(t) { t = clamp(t, 0, 1); return 1 - Math.pow(1 - t, 4); }
+  function easeInOutCubic(t) {
+    t = clamp(t, 0, 1);
+    return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  }
+  function easeOutBack(t) {
+    t = clamp(t, 0, 1);
+    const c1 = 1.35, c3 = c1 + 1;
+    return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+  }
+  function formatTime(sec) {
+    sec = Math.max(0, Math.round(sec));
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return m + ":" + (s < 10 ? "0" : "") + s;
+  }
+  function estCueMs(cue, rate) {
+    const effRate = clamp((rate || baseRate) + (cue.rateOffset || 0), 0.5, 1.8);
+    const speechMs = Math.max(1800, (cue.jp.length / (6.6 * effRate)) * 1000);
+    return speechMs + (cue.pauseAfterMs || 500);
+  }
+  function getTotalEstSec(rate) {
+    let total = 0;
+    for (let i = 0; i < CUES.length; i++) total += estCueMs(CUES[i], rate);
+    return total / 1000;
+  }
+  function getElapsedSec(idx, frac) {
+    let ms = 0;
+    for (let i = 0; i < idx; i++) ms += estCueMs(CUES[i], baseRate);
+    if (idx < CUES.length) ms += estCueMs(CUES[idx], baseRate) * clamp(frac, 0, 1);
+    return ms / 1000;
+  }
+
+  // Voice Engine (Prioritize Neural / Natural Japanese voices)
+  function scoreJapaneseVoice(v) {
+    const name = (v.name || "").toLowerCase();
+    const uri = (v.voiceURI || "").toLowerCase();
+    if (name.includes("nanami") && (name.includes("online") || name.includes("natural"))) return 100;
+    if (name.includes("keita") && (name.includes("online") || name.includes("natural"))) return 96;
+    if (name.includes("google") && (name.includes("日本語") || name.includes("japanese"))) return 90;
+    if (name.includes("kyoko") && (name.includes("enhanced") || name.includes("premium"))) return 86;
+    if (name.includes("otoya") && (name.includes("enhanced") || name.includes("premium"))) return 84;
+    if (name.includes("kyoko")) return 80;
+    if (name.includes("otoya")) return 78;
+    if (name.includes("online") || name.includes("natural") || name.includes("neural")) return 75;
+    if (name.includes("nanami") || name.includes("keita")) return 70;
+    if (uri.includes("siri") || name.includes("siri")) return 68;
+    if (name.includes("haruka") || name.includes("ayumi") || name.includes("ichiro")) return 40;
+    return 30;
+  }
+
+  function isNaturalVoice(v) {
+    if (!v) return false;
+    const n = (v.name || "").toLowerCase();
+    return n.includes("online") || n.includes("natural") || n.includes("neural") ||
+           n.includes("google") || n.includes("kyoko") || n.includes("otoya") || n.includes("siri");
+  }
+
+  function populateVoices() {
+    if (!("speechSynthesis" in window)) {
+      voiceSelect.innerHTML = '<option value="">この環境では音声合成が利用できません（字幕再生）</option>';
+      voiceTip.classList.add("show");
+      return;
+    }
+    const all = window.speechSynthesis.getVoices() || [];
+    const filtered = all.filter(function (v) {
+      const lang = (v.lang || "").toLowerCase();
+      return lang === "ja" || lang.startsWith("ja-") || lang.startsWith("ja_");
+    });
+    filtered.sort(function (a, b) { return scoreJapaneseVoice(b) - scoreJapaneseVoice(a); });
+    jaVoices = filtered;
+
+    const prevName = selectedVoice ? selectedVoice.name : "";
+    voiceSelect.innerHTML = "";
+
+    if (jaVoices.length === 0) {
+      const opt = document.createElement("option");
+      opt.value = "";
+      opt.textContent = "日本語音声が見つかりません（デフォルト / 字幕再生）";
+      voiceSelect.appendChild(opt);
+      selectedVoice = null;
+      voiceTip.classList.add("show");
+      return;
+    }
+
+    let bestNaturalFound = false;
+    jaVoices.forEach(function (v, idx) {
+      const opt = document.createElement("option");
+      opt.value = String(idx);
+      const natural = isNaturalVoice(v);
+      if (natural) bestNaturalFound = true;
+      opt.textContent = (natural ? "★ " : "") + v.name + (v.lang ? " (" + v.lang + ")" : "");
+      voiceSelect.appendChild(opt);
+    });
+
+    let pickIdx = 0;
+    if (prevName) {
+      const found = jaVoices.findIndex(function (v) { return v.name === prevName; });
+      if (found >= 0) pickIdx = found;
+    }
+    voiceSelect.value = String(pickIdx);
+    selectedVoice = jaVoices[pickIdx] || null;
+    if (!bestNaturalFound) voiceTip.classList.add("show");
+    else voiceTip.classList.remove("show");
+  }
+
+  voiceSelect.addEventListener("change", function () {
+    const idx = parseInt(voiceSelect.value, 10);
+    selectedVoice = !isNaN(idx) && jaVoices[idx] ? jaVoices[idx] : null;
+    if (isPlaying) playCue(currentIdx, true);
+  });
+
+  if (btnTestVoice) {
+    btnTestVoice.addEventListener("click", function () {
+      unlockMobileAudio();
+      if (!("speechSynthesis" in window)) {
+        alert("此瀏覽器不支援語音合成，請改用 Safari（iPhone）或 Chrome / Edge（Android）開啟此檔案。");
+        return;
+      }
+      if (jaVoices.length === 0) populateVoices();
+      try {
+        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+          window.speechSynthesis.cancel();
+        }
+        const testU = new SpeechSynthesisUtterance("こんにちは。音声テストです。");
+        activeUtterance = testU;
+        testU.lang = "ja-JP";
+        if (selectedVoice) testU.voice = selectedVoice;
+        testU.rate = baseRate;
+        testU.volume = 1.0;
+        btnTestVoice.textContent = "🔊 発声中...";
+        testU.onend = function () { btnTestVoice.textContent = "🔊 測試聲音"; };
+        testU.onerror = function () {
+          btnTestVoice.textContent = "⚠️ 無聲音";
+          voiceTip.classList.add("show");
+        };
+        window.speechSynthesis.speak(testU);
+        window.speechSynthesis.resume();
+      } catch (e) {
+        btnTestVoice.textContent = "⚠️ 無聲音";
+        voiceTip.classList.add("show");
+      }
+    });
+  }
+
+  if ("speechSynthesis" in window) {
+    populateVoices();
+    if (typeof window.speechSynthesis.onvoiceschanged !== "undefined") {
+      window.speechSynthesis.onvoiceschanged = populateVoices;
+    }
+    setTimeout(populateVoices, 400);
+    setTimeout(populateVoices, 1200);
+  } else {
+    populateVoices();
+  }
+
+  function clearAllTimers() {
+    if (pauseTimer) { clearTimeout(pauseTimer); pauseTimer = null; }
+    if (watchdogTimer) { clearTimeout(watchdogTimer); watchdogTimer = null; }
+    if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null; }
+    if (speakDelayTimer) { clearTimeout(speakDelayTimer); speakDelayTimer = null; }
+    if (keepAliveTimer) { clearInterval(keepAliveTimer); keepAliveTimer = null; }
+  }
+
+  function enterCueVisuals(idx, prevIdx) {
+    const cue = CUES[idx];
+    const now = performance.now();
+    const prevCueObj = (typeof prevIdx === "number" && prevIdx >= 0 && prevIdx < CUES.length && prevIdx !== idx) ? CUES[prevIdx] : null;
+
+    // Trigger smooth cross-dissolve + parallax glide on chapter change OR recap card switch
+    const isChapterSwitch = prevCueObj && cue.ch !== prevCueObj.ch;
+    const isRecapSwitch = prevCueObj && cue.ch === 5 && prevCueObj.ch === 5 && cue.layer !== prevCueObj.layer;
+    if (isChapterSwitch || isRecapSwitch) {
+      departingCue = prevCueObj;
+      departingLayerTimes = {
+        1: layerEnterTimes[1],
+        2: layerEnterTimes[2],
+        3: layerEnterTimes[3],
+        4: layerEnterTimes[4]
+      };
+      transitionStart = now;
+      transitionDir = (idx > prevIdx) ? 1 : -1;
+    }
+
+    cueStartTime = now;
+    if (cue.ch !== lastCh) {
+      lastCh = cue.ch;
+      chEnterTime = now;
+      layerEnterTimes = { 1: now, 2: now, 3: now, 4: now };
+      lastLayer = cue.layer;
+    } else if (cue.layer > lastLayer) {
+      for (let l = lastLayer + 1; l <= cue.layer; l++) {
+        layerEnterTimes[l] = now;
+      }
+      lastLayer = cue.layer;
+    } else if (cue.layer < lastLayer) {
+      layerEnterTimes = { 1: now, 2: now, 3: now, 4: now };
+      lastLayer = cue.layer;
+    }
+    updateUIState();
+  }
+
+  function advanceAfterPause(token, cue) {
+    if (!isPlaying || token !== playToken) return;
+    isSpeaking = false;
+    if (keepAliveTimer) { clearInterval(keepAliveTimer); keepAliveTimer = null; }
+    pauseTimer = setTimeout(function () {
+      if (!isPlaying || token !== playToken) return;
+      if (currentIdx + 1 < CUES.length) {
+        playCue(currentIdx + 1, false);
+      } else {
+        stopPlayback(true);
+      }
+    }, cue.pauseAfterMs || 500);
+  }
+
+  function runFallbackCue(token, cue) {
+    // Only fall back for this cue without permanently locking audio off
+    fallbackPill.classList.add("show");
+    voiceTip.classList.add("show");
+    isSpeaking = true;
+    const effRate = clamp(baseRate + (cue.rateOffset || 0), 0.5, 1.8);
+    const speechMs = Math.max(1800, (cue.jp.length / (6.6 * effRate)) * 1000);
+    fallbackTimer = setTimeout(function () {
+      if (!isPlaying || token !== playToken) return;
+      advanceAfterPause(token, cue);
+    }, speechMs);
+  }
+
+  function playCue(idx, fromUserGesture) {
+    const prevIdx = currentIdx;
+    currentIdx = clamp(idx, 0, CUES.length - 1);
+    playToken++;
+    const token = playToken;
+    clearAllTimers();
+
+    if (fromUserGesture) {
+      fallbackMode = false;
+      fallbackPill.classList.remove("show");
+      unlockMobileAudio();
+      if (jaVoices.length === 0) populateVoices();
+    }
+
+    if ("speechSynthesis" in window) {
+      try {
+        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+          window.speechSynthesis.cancel();
+        }
+      } catch (e) {}
+    }
+
+    isPlaying = true;
+    isSpeaking = false;
+    enterCueVisuals(currentIdx, prevIdx);
+    const cue = CUES[currentIdx];
+
+    if (!("speechSynthesis" in window)) {
+      fallbackMode = true;
+      runFallbackCue(token, cue);
+      return;
+    }
+
+    function startUtterance() {
+      if (!isPlaying || token !== playToken) return;
+      try {
+        const u = new SpeechSynthesisUtterance(cue.jp);
+        activeUtterance = u; // Prevent iOS/Android GC from killing speech mid-sentence
+        u.lang = "ja-JP";
+        if (selectedVoice) u.voice = selectedVoice;
+        u.rate = clamp(baseRate + (cue.rateOffset || 0), 0.5, 1.8);
+        u.pitch = clamp(1.0 + (cue.pitchOffset || 0), 0.5, 1.5);
+        u.volume = 1.0;
+
+        let started = false;
+        let ended = false;
+        u.onstart = function () {
+          if (token !== playToken) return;
+          started = true;
+          fallbackPill.classList.remove("show");
+          if (watchdogTimer) { clearTimeout(watchdogTimer); watchdogTimer = null; }
+          isSpeaking = true;
+        };
+        u.onend = function () {
+          if (ended || token !== playToken) return;
+          ended = true;
+          if (watchdogTimer) { clearTimeout(watchdogTimer); watchdogTimer = null; }
+          if (keepAliveTimer) { clearInterval(keepAliveTimer); keepAliveTimer = null; }
+          activeUtterance = null;
+          advanceAfterPause(token, cue);
+        };
+        u.onerror = function (ev) {
+          if (ended || token !== playToken) return;
+          if (ev && (ev.error === "interrupted" || ev.error === "canceled")) return;
+          ended = true;
+          if (watchdogTimer) { clearTimeout(watchdogTimer); watchdogTimer = null; }
+          if (keepAliveTimer) { clearInterval(keepAliveTimer); keepAliveTimer = null; }
+          activeUtterance = null;
+          runFallbackCue(token, cue);
+        };
+
+        // Mobile TTS wakeup can take 2-3s on first tap; also check speechSynthesis.speaking
+        watchdogTimer = setTimeout(function () {
+          if (!started && !ended && isPlaying && token === playToken) {
+            if (window.speechSynthesis && window.speechSynthesis.speaking) {
+              started = true;
+              isSpeaking = true;
+              return;
+            }
+            try { window.speechSynthesis.cancel(); } catch (e) {}
+            activeUtterance = null;
+            runFallbackCue(token, cue);
+          }
+        }, fromUserGesture ? 4200 : 2800);
+
+        // Keep-alive for Android Chrome / iOS Safari long-utterance bug
+        keepAliveTimer = setInterval(function () {
+          if (isPlaying && window.speechSynthesis && window.speechSynthesis.paused) {
+            try { window.speechSynthesis.resume(); } catch (e) {}
+          }
+        }, 4000);
+
+        window.speechSynthesis.speak(u);
+        try { window.speechSynthesis.resume(); } catch (e) {}
+      } catch (err) {
+        runFallbackCue(token, cue);
+      }
+    }
+
+    // CRITICAL FOR iOS SAFARI & ANDROID CHROME:
+    // Call speechSynthesis.speak() SYNCHRONOUSLY inside user gesture (zero setTimeout!)
+    if (fromUserGesture) {
+      startUtterance();
+    } else {
+      speakDelayTimer = setTimeout(startUtterance, 25);
+    }
+  }
+
+  function stopPlayback(finished) {
+    playToken++;
+    clearAllTimers();
+    isPlaying = false;
+    isSpeaking = false;
+    if ("speechSynthesis" in window) {
+      try { window.speechSynthesis.cancel(); } catch (e) {}
+    }
+    if (finished && isRecording) {
+      stopWebmRecording();
+    }
+    updateUIState();
+  }
+
+  function togglePlay() {
+    if (isPlaying) {
+      stopPlayback(false);
+    } else {
+      if (currentIdx >= CUES.length - 1) currentIdx = 0;
+      playCue(currentIdx, true);
+    }
+  }
+
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function initStaticUI() {
+    chapterStrip.innerHTML = "";
+    CHAPTERS.forEach(function (ch) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "ch-btn";
+      btn.dataset.ch = String(ch.ch);
+      btn.textContent = ch.title;
+      btn.addEventListener("click", function () {
+        const idx = CUES.findIndex(function (c) { return c.ch === ch.ch; });
+        if (idx >= 0) playCue(idx, true);
+      });
+      chapterStrip.appendChild(btn);
+    });
+
+    scrubberTicks.innerHTML = "";
+    const totalMs = getTotalEstSec(baseRate) * 1000;
+    CHAPTERS.forEach(function (ch) {
+      if (ch.ch === 0) return;
+      const idx = CUES.findIndex(function (c) { return c.ch === ch.ch; });
+      if (idx > 0) {
+        let ms = 0;
+        for (let i = 0; i < idx; i++) ms += estCueMs(CUES[i], baseRate);
+        const tick = document.createElement("div");
+        tick.className = "scrubber-tick";
+        tick.style.left = ((ms / totalMs) * 100).toFixed(2) + "%";
+        scrubberTicks.appendChild(tick);
+      }
+    });
+
+    grammarGrid.innerHTML = "";
+    [1, 2, 3, 4].forEach(function (chNum) {
+      const chCues = CUES.filter(function (c) { return c.ch === chNum; });
+      const rich = chCues[chCues.length - 1];
+      const card = document.createElement("div");
+      card.className = "g-card";
+      let exHtml = escapeHtml(rich.example);
+      if (rich.exKey && rich.example.includes(rich.exKey)) {
+        exHtml = escapeHtml(rich.example).replace(escapeHtml(rich.exKey), "<mark>" + escapeHtml(rich.exKey) + "</mark>");
+      }
+      card.innerHTML =
+        '<div class="g-head">' +
+          '<div class="g-kanji">' + escapeHtml(rich.kanji) + '</div>' +
+          '<div>' +
+            '<div class="g-name">' + escapeHtml(rich.grammar) + '</div>' +
+            '<div class="g-read">' + escapeHtml(rich.reading) + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<span class="g-pill">接続：' + escapeHtml(rich.conn) + '</span>' +
+        '<div class="g-note"><strong>漢字イメージ：</strong>' + escapeHtml(rich.kanjiNote) + '</div>' +
+        '<div class="g-note"><strong>ニュアンス：</strong>' + escapeHtml(rich.nuance) + '</div>' +
+        '<div class="g-ex">' +
+          '<div>' + exHtml + '</div>' +
+          '<div class="g-ex-zh">' + escapeHtml(rich.exZh) + '</div>' +
+        '</div>' +
+        (rich.diff ? '<div class="g-diff">⚖ 比較：' + escapeHtml(rich.diff) + '</div>' : '');
+      grammarGrid.appendChild(card);
+    });
+
+    transcriptList.innerHTML = "";
+    CUES.forEach(function (cue, idx) {
+      const row = document.createElement("button");
+      row.type = "button";
+      row.className = "t-row";
+      row.dataset.idx = String(idx);
+      row.innerHTML =
+        '<div class="t-meta"><span>#' + cue.id + '</span><span>CH ' + cue.ch + '</span></div>' +
+        '<div>' +
+          '<div class="t-jp">' + escapeHtml(cue.jp) + '</div>' +
+          '<div class="t-zh">' + escapeHtml(cue.zh) + '</div>' +
+        '</div>';
+      row.addEventListener("click", function () { playCue(idx, true); });
+      transcriptList.appendChild(row);
+    });
+  }
+
+  const mobileLiveCard = document.getElementById("mobileLiveCard");
+  const mlChapter = document.getElementById("mlChapter");
+  const mlJp = document.getElementById("mlJp");
+  const mlZh = document.getElementById("mlZh");
+  const mlFocus = document.getElementById("mlFocus");
+  const btnReaderMode = document.getElementById("btnReaderMode");
+  const btnFontCycle = document.getElementById("btnFontCycle");
+  const btnToggleStage = document.getElementById("btnToggleStage");
+  const dockPlay = document.getElementById("dockPlay");
+  const dockPrev = document.getElementById("dockPrev");
+  const dockNext = document.getElementById("dockNext");
+  const dockSpeed = document.getElementById("dockSpeed");
+  const dockCue = document.getElementById("dockCue");
+
+  const FONT_PRESETS = [
+    { label: "文字: 標準", jp: "18px", zh: "14px", ex: "15px" },
+    { label: "文字: 大", jp: "21px", zh: "15.5px", ex: "17px" },
+    { label: "文字: 特大", jp: "24px", zh: "17px", ex: "18.5px" }
+  ];
+  let fontPresetIdx = 0;
+
+  function updateMobileLiveCard(cue) {
+    if (!mobileLiveCard) return;
+    mlChapter.textContent = cue.chTitle || "JLPT N1";
+    mlJp.textContent = cue.jp || "";
+    mlZh.textContent = cue.zh || "";
+
+    if (cue.ch >= 1 && cue.ch <= 4 && cue.kanji) {
+      let exHtml = escapeHtml(cue.example || "");
+      if (cue.exKey && cue.example && cue.example.includes(cue.exKey)) {
+        exHtml = escapeHtml(cue.example).replace(escapeHtml(cue.exKey), "<mark>" + escapeHtml(cue.exKey) + "</mark>");
+      }
+      mlFocus.classList.remove("empty");
+      mlFocus.innerHTML =
+        '<div class="ml-focus-head">' +
+          '<div class="ml-kanji-seal">' + escapeHtml(cue.kanji) + '</div>' +
+          '<div>' +
+            '<div class="ml-focus-title">' + escapeHtml(cue.grammar || ("漢字「" + cue.kanji + "」")) + '</div>' +
+            '<div class="ml-focus-sub">' + escapeHtml(cue.reading ? (cue.reading + "｜" + cue.kanjiNote) : cue.kanjiNote) + '</div>' +
+          '</div>' +
+        '</div>' +
+        (cue.conn ? '<span class="g-pill">接続：' + escapeHtml(cue.conn) + '</span>' : '') +
+        (cue.nuance ? '<div class="g-note">' + escapeHtml(cue.nuance) + '</div>' : '') +
+        (cue.example ? '<div class="ml-focus-ex"><div>' + exHtml + '</div><div class="ml-focus-ex-zh">' + escapeHtml(cue.exZh || "") + '</div></div>' : '') +
+        (cue.diff ? '<div class="g-diff">⚖ ' + escapeHtml(cue.diff) + '</div>' : '');
+    } else if (cue.grammar) {
+      mlFocus.classList.remove("empty");
+      mlFocus.innerHTML =
+        '<div class="ml-focus-title">' + escapeHtml(cue.grammar) + '</div>' +
+        (cue.reading ? '<div class="ml-focus-sub">' + escapeHtml(cue.reading) + '</div>' : '') +
+        (cue.nuance ? '<div class="g-note">' + escapeHtml(cue.nuance) + '</div>' : '') +
+        (cue.diff ? '<div class="g-diff">⚖ ' + escapeHtml(cue.diff) + '</div>' : '');
+    } else {
+      mlFocus.classList.add("empty");
+      mlFocus.innerHTML = "";
+    }
+  }
+
+  function updateUIState() {
+    const cue = CUES[currentIdx];
+    btnPlay.textContent = isPlaying ? "⏸ 一時停止" : "▶ 再生";
+    if (dockPlay) dockPlay.textContent = isPlaying ? "⏸ 一時停止" : "▶ 再生";
+    if (dockCue) dockCue.textContent = (currentIdx + 1) + "/" + CUES.length;
+    if (dockSpeed) dockSpeed.textContent = baseRate.toFixed(2) + "x";
+    playOverlay.classList.toggle("hidden", isPlaying);
+    cueBadge.textContent = (currentIdx + 1) + " / " + CUES.length;
+
+    const chBtns = chapterStrip.querySelectorAll(".ch-btn");
+    chBtns.forEach(function (b) {
+      const isAct = Number(b.dataset.ch) === cue.ch;
+      b.classList.toggle("active", isAct);
+      if (isAct && window.innerWidth <= 768 && typeof b.scrollIntoView === "function") {
+        try { b.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" }); } catch (e) {}
+      }
+    });
+
+    const rows = transcriptList.querySelectorAll(".t-row");
+    rows.forEach(function (r) {
+      r.classList.toggle("active", Number(r.dataset.idx) === currentIdx);
+    });
+
+    updateMobileLiveCard(cue);
+  }
+
+  if (btnReaderMode) {
+    btnReaderMode.addEventListener("click", function () {
+      const on = mobileLiveCard.classList.toggle("force-show");
+      btnReaderMode.textContent = on ? "📱 關閉大字卡片" : "📱 大字閱讀模式";
+    });
+  }
+  if (btnFontCycle) {
+    btnFontCycle.addEventListener("click", function () {
+      fontPresetIdx = (fontPresetIdx + 1) % FONT_PRESETS.length;
+      const p = FONT_PRESETS[fontPresetIdx];
+      mobileLiveCard.style.setProperty("--ml-jp-size", p.jp);
+      mobileLiveCard.style.setProperty("--ml-zh-size", p.zh);
+      mobileLiveCard.style.setProperty("--ml-ex-size", p.ex);
+      btnFontCycle.textContent = p.label;
+    });
+  }
+  if (btnToggleStage) {
+    btnToggleStage.addEventListener("click", function () {
+      const hidden = stageWrap.classList.toggle("mobile-collapsed");
+      btnToggleStage.textContent = hidden ? "🎬 展開白板" : "🎬 白板收合";
+    });
+  }
+  if (dockPlay) dockPlay.addEventListener("click", togglePlay);
+  if (dockPrev) dockPrev.addEventListener("click", function () { btnPrev.click(); });
+  if (dockNext) dockNext.addEventListener("click", function () { btnNext.click(); });
+  if (dockSpeed) {
+    dockSpeed.addEventListener("click", function () {
+      const rates = [0.85, 0.95, 1.05];
+      const nextIdx = (rates.indexOf(baseRate) + 1) % rates.length;
+      baseRate = rates[nextIdx];
+      speedBtns.forEach(function (x) { x.classList.toggle("active", parseFloat(x.dataset.rate) === baseRate); });
+      dockSpeed.textContent = baseRate.toFixed(2) + "x";
+      if (isPlaying) playCue(currentIdx, true);
+    });
+  }
+
+  stageWrap.addEventListener("click", togglePlay);
+  btnPlay.addEventListener("click", togglePlay);
+  btnPrev.addEventListener("click", function () {
+    const prevIdx = currentIdx;
+    const nextIdx = Math.max(0, currentIdx - 1);
+    if (isPlaying) playCue(nextIdx, true);
+    else { currentIdx = nextIdx; enterCueVisuals(currentIdx, prevIdx); }
+  });
+  btnNext.addEventListener("click", function () {
+    const prevIdx = currentIdx;
+    const nextIdx = Math.min(CUES.length - 1, currentIdx + 1);
+    if (isPlaying) playCue(nextIdx, true);
+    else { currentIdx = nextIdx; enterCueVisuals(currentIdx, prevIdx); }
+  });
+  btnRestart.addEventListener("click", function () { playCue(0, true); });
+
+  speedBtns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      baseRate = parseFloat(b.dataset.rate) || 0.95;
+      speedBtns.forEach(function (x) { x.classList.toggle("active", x === b); });
+      if (dockSpeed) dockSpeed.textContent = baseRate.toFixed(2) + "x";
+      if (isPlaying) playCue(currentIdx, true);
+    });
+  });
+
+  scrubber.addEventListener("click", function (ev) {
+    const rect = scrubber.getBoundingClientRect();
+    const frac = clamp((ev.clientX - rect.left) / rect.width, 0, 1);
+    const targetMs = frac * getTotalEstSec(baseRate) * 1000;
+    let acc = 0;
+    let pick = 0;
+    for (let i = 0; i < CUES.length; i++) {
+      const d = estCueMs(CUES[i], baseRate);
+      if (targetMs <= acc + d) { pick = i; break; }
+      acc += d;
+      pick = i;
+    }
+    playCue(pick, true);
+  });
+
+  btnDownloadHtml.addEventListener("click", function () {
+    const clone = document.documentElement.cloneNode(true);
+    const ov = clone.querySelector("#playOverlay");
+    if (ov) ov.classList.remove("hidden");
+    const fp = clone.querySelector("#fallbackPill");
+    if (fp) fp.classList.remove("show");
+    const pb = clone.querySelector("#btnPlay");
+    if (pb) pb.textContent = "▶ 再生";
+    const sf = clone.querySelector("#scrubberFill");
+    if (sf) sf.style.width = "0%";
+    const rb = clone.querySelector("#btnRecordWebm");
+    if (rb) { rb.classList.remove("btn-recording"); rb.textContent = "⬇ 錄製影片 (.webm)"; }
+    const dp = clone.querySelector("#dockPlay");
+    if (dp) dp.textContent = "▶ 再生";
+    const sw = clone.querySelector("#stageWrap");
+    if (sw) sw.classList.remove("mobile-collapsed");
+    const ts = clone.querySelector("#btnToggleStage");
+    if (ts) ts.textContent = "🎬 白板收合";
+    const htmlStr = "<!DOCTYPE html>" + String.fromCharCode(10) + clone.outerHTML;
+    const blob = new Blob([htmlStr], { type: "text/html;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "jlpt-n1-lecture-20261229.html";
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 1000);
+  });
+
+  function stopWebmRecording() {
+    if (!isRecording || !mediaRecorder) return;
+    isRecording = false;
+    btnRecordWebm.classList.remove("btn-recording");
+    btnRecordWebm.textContent = "⬇ 錄製影片 (.webm)";
+    try {
+      if (mediaRecorder.state !== "inactive") mediaRecorder.stop();
+    } catch (e) {}
+  }
+
+  btnRecordWebm.addEventListener("click", function () {
+    if (isRecording) {
+      stopWebmRecording();
+      return;
+    }
+    if (typeof canvas.captureStream !== "function" || typeof MediaRecorder === "undefined") {
+      alert("このブラウザは Canvas 動画録画（MediaRecorder）に対応していません。Chrome / Edge をお試しください。");
+      return;
+    }
+    const stream = canvas.captureStream(30);
+    const mimeCandidates = ["video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm"];
+    let mimeType = "";
+    for (let i = 0; i < mimeCandidates.length; i++) {
+      if (MediaRecorder.isTypeSupported(mimeCandidates[i])) { mimeType = mimeCandidates[i]; break; }
+    }
+    recordedChunks = [];
+    try {
+      mediaRecorder = mimeType ? new MediaRecorder(stream, { mimeType: mimeType }) : new MediaRecorder(stream);
+    } catch (e) {
+      alert("録画の初期化に失敗しました: " + e.message);
+      return;
+    }
+    mediaRecorder.ondataavailable = function (ev) {
+      if (ev.data && ev.data.size > 0) recordedChunks.push(ev.data);
+    };
+    mediaRecorder.onstop = function () {
+      const blob = new Blob(recordedChunks, { type: mimeType || "video/webm" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "jlpt-n1-lecture-20261229.webm";
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 1500);
+    };
+    isRecording = true;
+    btnRecordWebm.classList.add("btn-recording");
+    btnRecordWebm.textContent = "⏹ 停止並下載 (.webm)";
+    mediaRecorder.start(250);
+    playCue(0);
+  });
+
+  // =========================================================================
+  // JAPANESE EDITORIAL STUDIO MOTION ENGINE (1280 x 720)
+  // =========================================================================
+  const W = 1280, H = 720;
+  const FONT_SANS = '"Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", "Noto Sans JP", sans-serif';
+  const FONT_SERIF = '"Yu Mincho", "Hiragino Mincho ProN", "MS PMincho", Georgia, serif';
+
+  const PAL = {
+    washiTop: "#FAF8F3",
+    washiBot: "#F2EFE6",
+    indigo: "#1B2A4A",
+    vermilion: "#C83E37",
+    teal: "#1E6B64",
+    slate: "#52607A",
+    card: "#FFFFFF",
+    border: "#E3DACB",
+    goldBg: "#FCF5E3",
+    goldBorder: "#E5C675",
+    goldInk: "#7B4E0A"
+  };
+
+  // Pre-rendered subtle washi paper grain texture (zero external assets)
+  let washiPattern = null;
+  (function buildWashiGrain() {
+    try {
+      const tile = document.createElement("canvas");
+      tile.width = 128;
+      tile.height = 128;
+      const tctx = tile.getContext("2d");
+      let seed = 4219;
+      function rand() {
+        seed = (seed * 16807) % 2147483647;
+        return (seed - 1) / 2147483646;
+      }
+      for (let i = 0; i < 420; i++) {
+        const x = rand() * 128;
+        const y = rand() * 128;
+        const a = 0.014 + rand() * 0.022;
+        tctx.fillStyle = rand() > 0.5 ? "rgba(130, 115, 92, " + a + ")" : "rgba(255, 255, 255, " + (a * 1.4) + ")";
+        tctx.fillRect(x, y, 1 + rand() * 2, 1);
+      }
+      // Delicate washi fiber threads
+      tctx.strokeStyle = "rgba(150, 136, 112, 0.035)";
+      tctx.lineWidth = 0.7;
+      for (let f = 0; f < 16; f++) {
+        const fx = rand() * 128;
+        const fy = rand() * 128;
+        tctx.beginPath();
+        tctx.moveTo(fx, fy);
+        tctx.lineTo(fx + (rand() - 0.5) * 18, fy + (rand() - 0.5) * 8);
+        tctx.stroke();
+      }
+      washiPattern = ctx.createPattern(tile, "repeat");
+    } catch (e) {
+      washiPattern = null;
+    }
+  })();
+
+  function roundRectPath(x, y, w, h, r) {
+    const rr = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + rr, y);
+    ctx.lineTo(x + w - rr, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + rr);
+    ctx.lineTo(x + w, y + h - rr);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - rr, y + h);
+    ctx.lineTo(x + rr, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - rr);
+    ctx.lineTo(x, y + rr);
+    ctx.quadraticCurveTo(x, y, x + rr, y);
+    ctx.closePath();
+  }
+
+  function wrapLines(text, maxWidth, font) {
+    if (!text) return [];
+    ctx.font = font;
+    const lines = [];
+    let current = "";
+    const nl = String.fromCharCode(10);
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (ch === nl) {
+        lines.push(current);
+        current = "";
+        continue;
+      }
+      const test = current + ch;
+      if (ctx.measureText(test).width > maxWidth && current.length > 0) {
+        lines.push(current);
+        current = ch;
+      } else {
+        current = test;
+      }
+    }
+    if (current) lines.push(current);
+    return lines;
+  }
+
+  function drawCardSurface(x, y, w, h, r) {
+    ctx.save();
+    ctx.shadowColor = "rgba(27, 42, 74, 0.065)";
+    ctx.shadowBlur = 20;
+    ctx.shadowOffsetY = 7;
+    roundRectPath(x, y, w, h, r);
+    ctx.fillStyle = PAL.card;
+    ctx.fill();
+    ctx.restore();
+
+    roundRectPath(x, y, w, h, r);
+    ctx.lineWidth = 1.25;
+    ctx.strokeStyle = PAL.border;
+    ctx.stroke();
+  }
+
+  // Artisanal brush-stroke / hanko seal ring animation
+  function drawHankoSealRing(cx, cy, rx, ry, progress) {
+    if (progress <= 0) return;
+    const p = clamp(progress, 0, 1);
+    const steps = 72;
+    const maxStep = Math.floor(steps * p);
+
+    ctx.save();
+    const startAngle = -Math.PI * 0.36;
+    const sweep = Math.PI * 2.12;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    for (let i = 1; i <= maxStep; i++) {
+      const t0 = (i - 1) / steps;
+      const t1 = i / steps;
+      const a0 = startAngle - t0 * sweep;
+      const a1 = startAngle - t1 * sweep;
+      const w0 = 1 + 0.022 * Math.sin(t0 * 9.5) + 0.012 * Math.cos(t0 * 6.3);
+      const w1 = 1 + 0.022 * Math.sin(t1 * 9.5) + 0.012 * Math.cos(t1 * 6.3);
+      const taper = 4.2 + 2.8 * Math.sin(t1 * Math.PI) + 0.6 * Math.cos(t1 * 14);
+      ctx.strokeStyle = PAL.vermilion;
+      ctx.lineWidth = taper;
+      ctx.beginPath();
+      ctx.moveTo(cx + Math.cos(a0) * rx * w0, cy + Math.sin(a0) * ry * w0);
+      ctx.lineTo(cx + Math.cos(a1) * rx * w1, cy + Math.sin(a1) * ry * w1);
+      ctx.stroke();
+    }
+
+    const innerP = clamp((p - 0.35) / 0.65, 0, 1);
+    if (innerP > 0) {
+      ctx.strokeStyle = "rgba(200, 62, 55, 0.28)";
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.ellipse(cx, cy, rx * 0.88, ry * 0.88, 0, startAngle, startAngle - Math.PI * 2 * innerP, true);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // Smooth highlighter-pen sweep + crisp vermilion brush underline
+  function drawHighlightAndUnderline(x, textY, width, lineHeight, highlightProg, underlineProg) {
+    if (width <= 0) return;
+    if (highlightProg > 0) {
+      const hw = width * clamp(highlightProg, 0, 1);
+      ctx.save();
+      roundRectPath(x - 3, textY + 3, hw + 6, lineHeight - 8, 5);
+      ctx.fillStyle = "rgba(200, 62, 55, 0.125)";
+      ctx.fill();
+      ctx.restore();
+    }
+    if (underlineProg > 0) {
+      const uw = width * clamp(underlineProg, 0, 1);
+      ctx.save();
+      ctx.strokeStyle = PAL.vermilion;
+      ctx.lineWidth = 4.2;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      const segs = 16;
+      const uy = textY + lineHeight - 5;
+      for (let i = 0; i <= segs; i++) {
+        const t = i / segs;
+        const px = x + uw * t;
+        const py = uy + Math.sin(t * Math.PI * 2) * 0.9;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.stroke();
+      ctx.restore();
+    }
+  }
+
+  // Bespoke animated visual diagram badge for each Kanji (受 / 伴 / 際 / 当)
+  function drawKanjiDiagramBadge(kanji, x, y, w, h, enterProg, now) {
+    if (!kanji || enterProg <= 0) return;
+    ctx.save();
+    ctx.globalAlpha *= enterProg;
+    ctx.translate(0, (1 - enterProg) * 10);
+
+    roundRectPath(x, y, w, h, 14);
+    ctx.fillStyle = "#FCFBF7";
+    ctx.fill();
+    ctx.lineWidth = 1.2;
+    ctx.strokeStyle = PAL.border;
+    ctx.stroke();
+
+    const cx = x + w / 2;
+    const cy = y + h / 2 - 8;
+    const pulse = 0.5 + 0.5 * Math.sin(now * 0.003);
+    const anim = easeOutQuart(enterProg);
+
+    let caption = "";
+
+    if (kanji === "受") {
+      caption = "受け止めて対応へ";
+      // Incoming event node & arrow entering cradling receiver arc
+      const arcX = cx + 8;
+      ctx.strokeStyle = PAL.indigo;
+      ctx.lineWidth = 3.5;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.arc(arcX, cy, 28, Math.PI * 0.55, Math.PI * 1.45, false);
+      ctx.stroke();
+
+      // Incoming animated sphere (left -> cradle)
+      const inX = cx - 72 + 54 * anim;
+      ctx.beginPath();
+      ctx.arc(inX, cy, 10, 0, Math.PI * 2);
+      ctx.fillStyle = PAL.vermilion;
+      ctx.fill();
+
+      // Outgoing response wave (cradle -> right)
+      const rWave = 14 + 26 * anim;
+      ctx.beginPath();
+      ctx.arc(arcX + 20, cy, rWave * 0.55, -0.7, 0.7);
+      ctx.strokeStyle = "rgba(30, 107, 100, " + (0.35 + 0.45 * pulse).toFixed(2) + ")";
+      ctx.lineWidth = 2.6;
+      ctx.stroke();
+
+      const outEnd = arcX + 12 + 48 * anim;
+      ctx.strokeStyle = PAL.teal;
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(arcX + 12, cy);
+      ctx.lineTo(outEnd, cy);
+      ctx.stroke();
+      if (anim > 0.7) {
+        ctx.beginPath();
+        ctx.moveTo(outEnd - 8, cy - 6);
+        ctx.lineTo(outEnd, cy);
+        ctx.lineTo(outEnd - 8, cy + 6);
+        ctx.stroke();
+      }
+    } else if (kanji === "伴") {
+      caption = "変化と並んで連動";
+      const x1 = cx - 70;
+      const travel = 128 * anim;
+      const drift = Math.sin(now * 0.0024) * 3;
+      // Parallel rails
+      [-18, 18].forEach(function (oy, idx) {
+        ctx.strokeStyle = "#DDD5C7";
+        ctx.lineWidth = 2.5;
+        ctx.lineCap = "round";
+        ctx.beginPath();
+        ctx.moveTo(x1, cy + oy);
+        ctx.lineTo(cx + 72, cy + oy);
+        ctx.stroke();
+
+        ctx.strokeStyle = idx === 0 ? PAL.indigo : PAL.vermilion;
+        ctx.lineWidth = 3.5;
+        ctx.beginPath();
+        ctx.moveTo(x1, cy + oy);
+        ctx.lineTo(x1 + travel, cy + oy);
+        ctx.stroke();
+      });
+
+      // Linking dashed bridge moving together
+      const px = x1 + travel + drift * 0.4;
+      ctx.setLineDash([4, 3]);
+      ctx.strokeStyle = PAL.teal;
+      ctx.lineWidth = 2.2;
+      ctx.beginPath();
+      ctx.moveTo(px, cy - 18);
+      ctx.lineTo(px, cy + 18);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Side-by-side nodes
+      ctx.beginPath();
+      ctx.arc(px, cy - 18, 8.5, 0, Math.PI * 2);
+      ctx.fillStyle = PAL.indigo;
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(px, cy + 18, 8.5 + pulse * 1.1, 0, Math.PI * 2);
+      ctx.fillStyle = PAL.vermilion;
+      ctx.fill();
+    } else if (kanji === "際") {
+      caption = "ちょうどその節目・きわ";
+      // Left and right neutral zones separated by vertical threshold
+      roundRectPath(cx - 72, cy - 28, 66, 56, 8);
+      ctx.fillStyle = "rgba(27, 42, 74, 0.06)";
+      ctx.fill();
+      roundRectPath(cx + 6, cy - 28, 66, 56, 8);
+      ctx.fillStyle = "rgba(30, 107, 100, 0.09)";
+      ctx.fill();
+
+      // Vertical boundary line
+      const halfH = 34 * anim;
+      ctx.strokeStyle = PAL.vermilion;
+      ctx.lineWidth = 3.6;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(cx, cy - halfH);
+      ctx.lineTo(cx, cy + halfH);
+      ctx.stroke();
+
+      // Highlighted edge marker ring right on the boundary
+      ctx.beginPath();
+      ctx.arc(cx, cy, 12 + pulse * 2, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(200, 62, 55, 0.16)";
+      ctx.fill();
+      ctx.lineWidth = 2.4;
+      ctx.strokeStyle = PAL.vermilion;
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(cx, cy, 5, 0, Math.PI * 2);
+      ctx.fillStyle = PAL.vermilion;
+      ctx.fill();
+    } else if (kanji === "当") {
+      caption = "重要事の直前で向き合う";
+      // Preparation arrow heading straight into target square
+      const targetX = cx + 48;
+      const startX = cx - 72;
+      const arrowEnd = startX + 86 * anim;
+
+      ctx.strokeStyle = PAL.indigo;
+      ctx.lineWidth = 3.4;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(startX, cy);
+      ctx.lineTo(arrowEnd, cy);
+      ctx.stroke();
+      if (anim > 0.65) {
+        ctx.beginPath();
+        ctx.moveTo(arrowEnd - 9, cy - 7);
+        ctx.lineTo(arrowEnd, cy);
+        ctx.lineTo(arrowEnd - 9, cy + 7);
+        ctx.stroke();
+      }
+
+      // Soft anticipation halo right before the milestone block
+      ctx.beginPath();
+      ctx.arc(targetX, cy, 24 + pulse * 3, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(30, 107, 100, 0.10)";
+      ctx.fill();
+
+      // Target milestone square
+      roundRectPath(targetX - 18, cy - 18, 36, 36, 8);
+      ctx.fillStyle = "rgba(200, 62, 55, 0.14)";
+      ctx.fill();
+      ctx.lineWidth = 2.6;
+      ctx.strokeStyle = PAL.vermilion;
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(targetX, cy, 6, 0, Math.PI * 2);
+      ctx.fillStyle = PAL.teal;
+      ctx.fill();
+    }
+
+    ctx.textAlign = "center";
+    ctx.textBaseline = "bottom";
+    ctx.font = "700 13.5px " + FONT_SANS;
+    ctx.fillStyle = PAL.slate;
+    ctx.fillText(caption, cx, y + h - 12);
+
+    ctx.restore();
+  }
+
+  function drawStudioBackground() {
+    const grad = ctx.createLinearGradient(0, 0, 0, H);
+    grad.addColorStop(0, PAL.washiTop);
+    grad.addColorStop(1, PAL.washiBot);
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, W, H);
+
+    if (washiPattern) {
+      ctx.fillStyle = washiPattern;
+      ctx.fillRect(0, 0, W, H);
+    }
+
+    const vig = ctx.createRadialGradient(W * 0.5, H * 0.44, 240, W * 0.5, H * 0.5, 860);
+    vig.addColorStop(0, "rgba(255, 255, 255, 0)");
+    vig.addColorStop(1, "rgba(27, 42, 74, 0.055)");
+    ctx.fillStyle = vig;
+    ctx.fillRect(0, 0, W, H);
+
+    ctx.save();
+    ctx.strokeStyle = "rgba(82, 96, 122, 0.075)";
+    ctx.lineWidth = 1;
+    for (let y = 104; y < 562; y += 48) {
+      ctx.beginPath();
+      ctx.moveTo(44, y);
+      ctx.lineTo(W - 44, y);
+      ctx.stroke();
+    }
+    ctx.fillStyle = PAL.indigo;
+    ctx.fillRect(0, 0, W, 4);
+    ctx.fillStyle = PAL.vermilion;
+    ctx.fillRect(0, 0, 180, 4);
+    ctx.restore();
+  }
+
+  function drawTopEditorialHeader(cue) {
+    const isIntroOrRecap = cue.ch === 0 || cue.ch === 5;
+    ctx.save();
+
+    ctx.font = "700 18.5px " + FONT_SANS;
+    const badgeText = "CH " + cue.ch + "  " + cue.chTitle;
+    const bw = ctx.measureText(badgeText).width + 34;
+    roundRectPath(44, 22, bw, 38, 19);
+    ctx.fillStyle = isIntroOrRecap ? PAL.indigo : PAL.vermilion;
+    ctx.fill();
+    ctx.fillStyle = "#FFFFFF";
+    ctx.textAlign = "left";
+    ctx.textBaseline = "middle";
+    ctx.fillText(badgeText, 61, 41);
+
+    ctx.font = "600 16.5px " + FONT_SANS;
+    ctx.fillStyle = PAL.slate;
+    ctx.fillText(SCRIPT_DATA.meta.title + " ｜ " + SCRIPT_DATA.meta.targetLevel, 44 + bw + 18, 41);
+
+    const dotStart = W - 210;
+    for (let i = 0; i < CHAPTERS.length; i++) {
+      const dx = dotStart + i * 16;
+      const active = i === cue.ch;
+      ctx.beginPath();
+      ctx.arc(dx, 41, active ? 5 : 3.5, 0, Math.PI * 2);
+      ctx.fillStyle = active ? PAL.vermilion : (i < cue.ch ? PAL.teal : "#D3CABB");
+      ctx.fill();
+    }
+
+    roundRectPath(W - 108, 25, 64, 32, 8);
+    ctx.fillStyle = "#EAE3D5";
+    ctx.fill();
+    ctx.font = "700 14.5px " + FONT_SANS;
+    ctx.fillStyle = PAL.indigo;
+    ctx.textAlign = "center";
+    ctx.fillText(baseRate.toFixed(2) + "x", W - 76, 41);
+
+    ctx.strokeStyle = "rgba(27, 42, 74, 0.08)";
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(44, 74);
+    ctx.lineTo(W - 44, 74);
+    ctx.stroke();
+
+    ctx.restore();
+  }
+
+  function drawExampleCard(text, exKey, exZh, boxX, boxY, boxW, boxH, revealProg, hlProg, ulProg) {
+    ctx.save();
+    ctx.globalAlpha *= revealProg;
+    ctx.translate(0, (1 - revealProg) * 14);
+
+    drawCardSurface(boxX, boxY, boxW, boxH, 14);
+
+    roundRectPath(boxX, boxY, 6, boxH, 3);
+    ctx.fillStyle = PAL.vermilion;
+    ctx.fill();
+
+    ctx.font = "700 13px " + FONT_SANS;
+    ctx.fillStyle = PAL.vermilion;
+    ctx.textAlign = "left";
+    ctx.textBaseline = "top";
+    ctx.fillText("NEWS EXAMPLE ／ 例文", boxX + 24, boxY + 14);
+
+    const exFont = "700 26px " + FONT_SANS;
+    const maxTextW = boxW - 52;
+    const lines = wrapLines(text, maxTextW, exFont);
+    const startY = boxY + 40;
+    const lineH = 38;
+
+    ctx.font = exFont;
+    let matchedSingleLine = false;
+    lines.forEach(function (line, li) {
+      if (exKey && line.includes(exKey)) {
+        matchedSingleLine = true;
+        const idx = line.indexOf(exKey);
+        const before = line.slice(0, idx);
+        const ux = boxX + 24 + ctx.measureText(before).width;
+        const uw = ctx.measureText(exKey).width;
+        drawHighlightAndUnderline(ux, startY + li * lineH, uw, lineH, hlProg, ulProg);
+      }
+    });
+    if (exKey && !matchedSingleLine && text.includes(exKey)) {
+      let charOffset = 0;
+      const keyStart = text.indexOf(exKey);
+      const keyEnd = keyStart + exKey.length;
+      lines.forEach(function (line, li) {
+        const lStart = charOffset;
+        const lEnd = charOffset + line.length;
+        const oStart = Math.max(lStart, keyStart);
+        const oEnd = Math.min(lEnd, keyEnd);
+        if (oStart < oEnd) {
+          const before = line.slice(0, oStart - lStart);
+          const seg = line.slice(oStart - lStart, oEnd - lStart);
+          const ux = boxX + 24 + ctx.measureText(before).width;
+          const uw = ctx.measureText(seg).width;
+          drawHighlightAndUnderline(ux, startY + li * lineH, uw, lineH, hlProg, ulProg);
+        }
+        charOffset += line.length;
+      });
+    }
+
+    ctx.font = exFont;
+    ctx.fillStyle = PAL.indigo;
+    lines.forEach(function (line, li) {
+      ctx.fillText(line, boxX + 24, startY + li * lineH);
+    });
+
+    if (exZh) {
+      const zhFont = "500 16.5px " + FONT_SANS;
+      const zhLines = wrapLines(exZh, maxTextW, zhFont);
+      ctx.font = zhFont;
+      ctx.fillStyle = PAL.slate;
+      const zhY = startY + lines.length * lineH + 8;
+      zhLines.slice(0, 2).forEach(function (zl, zi) {
+        if (zhY + zi * 22 + 18 <= boxY + boxH - 6) {
+          ctx.fillText(zl, boxX + 24, zhY + zi * 22);
+        }
+      });
+    }
+
+    ctx.restore();
+  }
+
+  function drawIntroScene(cue, lTimes, now) {
+    const l1 = easeOutCubic((now - lTimes[1]) / 500);
+    const l2 = easeOutCubic((now - lTimes[2]) / 540);
+    const hlProg = easeOutQuart((now - lTimes[1] - 180) / 520);
+    const ulProg = easeOutQuart((now - lTimes[1] - 280) / 620);
+
+    ctx.save();
+    ctx.globalAlpha *= l1;
+    ctx.font = "700 16.5px " + FONT_SANS;
+    ctx.fillStyle = PAL.teal;
+    ctx.textAlign = "left";
+    ctx.textBaseline = "top";
+    ctx.fillText("📰  " + SCRIPT_DATA.meta.source, 84, 96);
+    ctx.restore();
+
+    drawExampleCard(cue.example, cue.exKey, cue.exZh, 84, 128, W - 168, 166, l1, hlProg, ulProg);
+
+    if (cue.layer >= 2) {
+      ctx.save();
+      ctx.globalAlpha *= l2;
+      ctx.translate(0, (1 - l2) * 16);
+
+      ctx.font = "800 21px " + FONT_SANS;
+      ctx.fillStyle = PAL.indigo;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      ctx.fillText("今日学ぶ4つのN1文法（漢字一字のイメージ）", 84, 318);
+
+      const items = [
+        { k: "受", g: "〜を受け", sub: "出来事の契機", tag: "01" },
+        { k: "伴", g: "〜に伴い", sub: "変化との並走", tag: "02" },
+        { k: "際", g: "〜に際し", sub: "客観的な節目", tag: "03" },
+        { k: "当", g: "〜にあたり", sub: "直前の準備", tag: "04" }
+      ];
+      const cardW = 263, gap = 20, startX = 84, y = 356, cardH = 186;
+      items.forEach(function (it, i) {
+        const stagger = easeOutCubic((now - lTimes[2] - i * 80) / 460);
+        const x = startX + i * (cardW + gap);
+        ctx.save();
+        ctx.globalAlpha *= stagger;
+        ctx.translate(0, (1 - stagger) * 12);
+
+        drawCardSurface(x, y, cardW, cardH, 14);
+
+        ctx.font = "700 12.5px " + FONT_SANS;
+        ctx.fillStyle = PAL.teal;
+        ctx.textAlign = "left";
+        ctx.textBaseline = "top";
+        ctx.fillText("POINT " + it.tag, x + 20, y + 16);
+
+        const kx = x + 62, ky = y + 98;
+        ctx.beginPath();
+        ctx.arc(kx, ky, 37, 0, Math.PI * 2);
+        ctx.fillStyle = "#FDF4F3";
+        ctx.fill();
+
+        ctx.font = "700 48px " + FONT_SERIF;
+        ctx.fillStyle = PAL.indigo;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(it.k, kx, ky + 2);
+        drawHankoSealRing(kx, ky, 38, 38, clamp(stagger * 1.25 - 0.1, 0, 1));
+
+        ctx.textAlign = "left";
+        ctx.font = "800 22px " + FONT_SANS;
+        ctx.fillStyle = PAL.indigo;
+        ctx.fillText(it.g, x + 114, y + 84);
+
+        ctx.font = "600 15px " + FONT_SANS;
+        ctx.fillStyle = PAL.slate;
+        ctx.fillText(it.sub, x + 114, y + 116);
+
+        ctx.restore();
+      });
+      ctx.restore();
+    }
+  }
+
+  function drawGrammarScene(cue, lTimes, now) {
+    const l1 = easeOutCubic((now - lTimes[1]) / 480);
+    const ringProg = easeOutQuart((now - lTimes[1] - 110) / 720);
+    const diagProg = easeOutCubic((now - lTimes[1] - 260) / 540);
+    const l2 = easeOutCubic((now - lTimes[2]) / 460);
+    const l3 = easeOutCubic((now - lTimes[3]) / 460);
+    const hlProg = easeOutQuart((now - lTimes[3] - 140) / 500);
+    const ulProg = easeOutQuart((now - lTimes[3] - 240) / 620);
+    const l4 = easeOutCubic((now - lTimes[4]) / 460);
+
+    const kCx = 198, kCy = 204;
+    const floatY = Math.sin(now * 0.0018) * 3.5;
+
+    ctx.save();
+    ctx.globalAlpha *= l1;
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(kCx, kCy + 90, 56 - floatY * 1.2, 9, 0, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(27, 42, 74, 0.085)";
+    ctx.fill();
+    ctx.restore();
+
+    ctx.save();
+    ctx.translate(0, floatY);
+
+    ctx.save();
+    ctx.shadowColor = "rgba(27, 42, 74, 0.08)";
+    ctx.shadowBlur = 22;
+    ctx.shadowOffsetY = 8;
+    ctx.beginPath();
+    ctx.arc(kCx, kCy, 82, 0, Math.PI * 2);
+    ctx.fillStyle = "#FFFDF9";
+    ctx.fill();
+    ctx.restore();
+
+    const kScale = 0.86 + 0.14 * easeOutBack(l1);
+    ctx.save();
+    ctx.translate(kCx, kCy);
+    ctx.scale(kScale, kScale);
+    ctx.font = "700 112px " + FONT_SERIF;
+    ctx.fillStyle = PAL.indigo;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(cue.kanji, 0, 3);
+    ctx.restore();
+
+    drawHankoSealRing(kCx, kCy, 86, 84, ringProg);
+    ctx.restore();
+
+    ctx.textAlign = "center";
+    ctx.textBaseline = "top";
+    ctx.font = "700 13px " + FONT_SANS;
+    ctx.fillStyle = PAL.vermilion;
+    ctx.fillText("漢字イメージ", kCx, 308);
+
+    const noteFont = "600 16.5px " + FONT_SANS;
+    const noteLines = wrapLines(cue.kanjiNote, 260, noteFont);
+    ctx.font = noteFont;
+    ctx.fillStyle = PAL.indigo;
+    noteLines.slice(0, 2).forEach(function (line, i) {
+      ctx.fillText(line, kCx, 330 + i * 24);
+    });
+
+    drawKanjiDiagramBadge(cue.kanji, 76, 396, 244, 150, diagProg, now);
+    ctx.restore();
+
+    const rx = 376, rw = W - rx - 48;
+
+    if (cue.layer >= 2 && cue.grammar) {
+      ctx.save();
+      ctx.globalAlpha *= l2;
+      ctx.translate(0, (1 - l2) * 14);
+
+      const gy = 98, gh = 172;
+      drawCardSurface(rx, gy, rw, gh, 16);
+
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      ctx.font = "800 42px " + FONT_SANS;
+      ctx.fillStyle = PAL.indigo;
+      ctx.fillText(cue.grammar, rx + 28, gy + 18);
+
+      const gW = ctx.measureText(cue.grammar).width;
+      ctx.font = "600 19px " + FONT_SANS;
+      ctx.fillStyle = PAL.slate;
+      ctx.fillText("（" + cue.reading + "）", rx + 36 + gW, gy + 36);
+
+      if (cue.conn) {
+        ctx.font = "700 16.5px " + FONT_SANS;
+        const connLabel = "接続： " + cue.conn;
+        const cw = ctx.measureText(connLabel).width + 26;
+        roundRectPath(rx + 28, gy + 76, cw, 32, 8);
+        ctx.fillStyle = "#EAF5F3";
+        ctx.fill();
+        ctx.fillStyle = PAL.teal;
+        ctx.textBaseline = "middle";
+        ctx.fillText(connLabel, rx + 41, gy + 92);
+      }
+
+      const nuFont = "600 19.5px " + FONT_SANS;
+      const nuLines = wrapLines("▶ " + cue.nuance, rw - 56, nuFont);
+      ctx.font = nuFont;
+      ctx.fillStyle = PAL.indigo;
+      ctx.textBaseline = "top";
+      nuLines.slice(0, 2).forEach(function (nl, ni) {
+        ctx.fillText(nl, rx + 28, gy + 122 + ni * 25);
+      });
+
+      ctx.restore();
+    }
+
+    if (cue.layer >= 3 && cue.example) {
+      const exY = 288;
+      const exH = cue.diff ? 168 : 196;
+      drawExampleCard(cue.example, cue.exKey, cue.exZh, rx, exY, rw, exH, l3, hlProg, ulProg);
+    }
+
+    if (cue.layer >= 4 && cue.diff) {
+      ctx.save();
+      ctx.globalAlpha *= l4;
+      ctx.translate(0, (1 - l4) * 12);
+
+      const dy = 472, dh = 84;
+      roundRectPath(rx, dy, rw, dh, 13);
+      ctx.fillStyle = PAL.goldBg;
+      ctx.fill();
+      ctx.lineWidth = 1.6;
+      ctx.strokeStyle = PAL.goldBorder;
+      ctx.stroke();
+
+      ctx.textAlign = "left";
+      ctx.textBaseline = "top";
+      ctx.font = "800 14.5px " + FONT_SANS;
+      ctx.fillStyle = PAL.goldInk;
+      ctx.fillText("⚖ 比較ポイント", rx + 20, dy + 13);
+
+      const dFont = "700 18.5px " + FONT_SANS;
+      const dLines = wrapLines(cue.diff, rw - 40, dFont);
+      ctx.font = dFont;
+      ctx.fillStyle = PAL.indigo;
+      dLines.slice(0, 2).forEach(function (dl, di) {
+        ctx.fillText(dl, rx + 20, dy + 38 + di * 22);
+      });
+
+      ctx.restore();
+    }
+  }
+
+  function drawRecapScene(cue, lTimes, now) {
+    const enterT = Math.max(lTimes[cue.layer] || cueStartTime, chEnterTime);
+    const lProg = easeOutCubic((now - enterT) / 480);
+    const ringProg = easeOutQuart((now - enterT - 120) / 680);
+
+    if (cue.layer <= 2) {
+      const cx = 120, cy = 110, cw = W - 240, ch = 436;
+      ctx.save();
+      ctx.globalAlpha *= lProg;
+      ctx.translate(0, (1 - lProg) * 12);
+
+      drawCardSurface(cx, cy, cw, ch, 18);
+
+      ctx.font = "800 22px " + FONT_SANS;
+      ctx.fillStyle = PAL.teal;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "top";
+      ctx.fillText(cue.grammar, W / 2, cy + 28);
+
+      ctx.font = "700 92px " + FONT_SERIF;
+      ctx.fillStyle = PAL.indigo;
+      ctx.textBaseline = "middle";
+      ctx.fillText(cue.kanji, W / 2, cy + 138);
+      drawHankoSealRing(W / 2, cy + 136, 174, 68, ringProg);
+
+      ctx.font = "800 30px " + FONT_SANS;
+      ctx.fillStyle = PAL.indigo;
+      ctx.fillText(cue.reading, W / 2, cy + 242);
+
+      ctx.font = "600 17.5px " + FONT_SANS;
+      ctx.fillStyle = PAL.slate;
+      ctx.fillText(cue.nuance, W / 2, cy + 282);
+
+      if (cue.diff) {
+        roundRectPath(cx + 64, cy + 322, cw - 128, 76, 12);
+        ctx.fillStyle = PAL.goldBg;
+        ctx.fill();
+        ctx.strokeStyle = PAL.goldBorder;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+        ctx.font = "700 20px " + FONT_SANS;
+        ctx.fillStyle = PAL.indigo;
+        ctx.fillText(cue.diff, W / 2, cy + 360);
+      }
+
+      ctx.restore();
+    } else {
+      ctx.save();
+      ctx.globalAlpha *= lProg;
+      ctx.translate(0, (1 - lProg) * 12);
+
+      const cx = 180, cy = 122, cw = W - 360, ch = 412;
+      drawCardSurface(cx, cy, cw, ch, 20);
+
+      const sx = W / 2, sy = cy + 92;
+      ctx.beginPath();
+      ctx.arc(sx, sy, 44, 0, Math.PI * 2);
+      ctx.fillStyle = "#FDF4F3";
+      ctx.fill();
+      ctx.font = "700 42px " + FONT_SERIF;
+      ctx.fillStyle = PAL.vermilion;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("済", sx, sy + 2);
+      drawHankoSealRing(sx, sy, 46, 46, ringProg);
+
+      ctx.font = "800 42px " + FONT_SANS;
+      ctx.fillStyle = PAL.indigo;
+      ctx.fillText(cue.grammar, W / 2, cy + 194);
+
+      ctx.font = "700 23px " + FONT_SANS;
+      ctx.fillStyle = PAL.teal;
+      ctx.fillText(cue.reading, W / 2, cy + 248);
+
+      ctx.font = "600 18px " + FONT_SANS;
+      ctx.fillStyle = PAL.slate;
+      ctx.fillText(cue.nuance, W / 2, cy + 294);
+
+      const minis = ["受", "伴", "際", "当"];
+      minis.forEach(function (mk, mi) {
+        const mx = W / 2 - 126 + mi * 84;
+        const my = cy + 356;
+        ctx.beginPath();
+        ctx.arc(mx, my, 24, 0, Math.PI * 2);
+        ctx.fillStyle = "#FDF4F3";
+        ctx.fill();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = PAL.vermilion;
+        ctx.stroke();
+        ctx.font = "700 24px " + FONT_SERIF;
+        ctx.fillStyle = PAL.indigo;
+        ctx.fillText(mk, mx, my + 1);
+      });
+
+      ctx.restore();
+    }
+  }
+
+  function renderSceneForCue(cue, lTimes, now) {
+    if (cue.ch === 0) {
+      drawIntroScene(cue, lTimes, now);
+    } else if (cue.ch >= 1 && cue.ch <= 4) {
+      drawGrammarScene(cue, lTimes, now);
+    } else {
+      drawRecapScene(cue, lTimes, now);
+    }
+  }
+
+  function drawCinematicLowerThird(cue, now, cueFrac) {
+    const dockX = 28, dockY = 574, dockW = W - 56, dockH = 126;
+    const cueAlpha = easeOutCubic((now - cueStartTime) / 260);
+    const cueSlide = (1 - cueAlpha) * 6;
+
+    ctx.save();
+
+    ctx.save();
+    ctx.shadowColor = "rgba(18, 28, 48, 0.24)";
+    ctx.shadowBlur = 24;
+    ctx.shadowOffsetY = 8;
+    roundRectPath(dockX, dockY, dockW, dockH, 16);
+    ctx.fillStyle = "rgba(21, 31, 52, 0.91)";
+    ctx.fill();
+    ctx.restore();
+
+    roundRectPath(dockX, dockY, dockW, dockH, 16);
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = "rgba(255, 255, 255, 0.14)";
+    ctx.stroke();
+
+    const toneColors = {
+      warm: "#EAB308",
+      explain: "#38BDF8",
+      example: "#F0625B",
+      emphasis: "#FB7185",
+      recap: "#2DD4BF"
+    };
+    const accent = toneColors[cue.tone] || "#38BDF8";
+    roundRectPath(dockX + 12, dockY + 22, 4, dockH - 48, 2);
+    ctx.fillStyle = accent;
+    ctx.fill();
+
+    const barCount = 7;
+    const barW = 4;
+    const barGap = 4;
+    const wfLeft = dockX + 28;
+    const wfCy = dockY + 58;
+    for (let i = 0; i < barCount; i++) {
+      let bh = 6;
+      if (isSpeaking) {
+        const w1 = Math.sin(now * 0.008 + i * 0.85);
+        const w2 = Math.cos(now * 0.0046 + i * 0.45);
+        const env = 0.55 + 0.45 * Math.sin((i / (barCount - 1)) * Math.PI);
+        bh = 7 + Math.abs(w1 * w2) * 30 * env;
+      } else if (isPlaying) {
+        bh = 6 + Math.abs(Math.sin(now * 0.003 + i * 0.6)) * 5;
+      }
+      ctx.fillStyle = isSpeaking ? accent : "rgba(203, 213, 225, 0.35)";
+      roundRectPath(wfLeft + i * (barW + barGap), wfCy - bh / 2, barW, bh, 2);
+      ctx.fill();
+    }
+
+    ctx.save();
+    ctx.globalAlpha = cueAlpha;
+    ctx.translate(0, cueSlide);
+
+    const jpFont = "700 27px " + FONT_SANS;
+    const jpLines = wrapLines(cue.jp, 980, jpFont);
+    ctx.font = jpFont;
+    ctx.fillStyle = "#FAF8F3";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "top";
+    const jpStartY = jpLines.length > 1 ? dockY + 14 : dockY + 24;
+    jpLines.slice(0, 2).forEach(function (line, i) {
+      ctx.fillText(line, W / 2, jpStartY + i * 34);
+    });
+
+    let zhSize = 17.5;
+    ctx.font = "500 " + zhSize + "px " + FONT_SANS;
+    if (ctx.measureText(cue.zh).width > 980) {
+      zhSize = 15.5;
+      ctx.font = "500 " + zhSize + "px " + FONT_SANS;
+    }
+    ctx.fillStyle = "#CBD5E6";
+    const zhY = jpLines.length > 1 ? dockY + 86 : dockY + 72;
+    ctx.fillText(cue.zh, W / 2, zhY);
+    ctx.restore();
+
+    ctx.font = "600 13px " + FONT_SANS;
+    ctx.fillStyle = "rgba(203, 213, 230, 0.65)";
+    ctx.textAlign = "right";
+    ctx.textBaseline = "middle";
+    const cueNumStr = (currentIdx + 1 < 10 ? "0" : "") + (currentIdx + 1) + " / " + CUES.length;
+    ctx.fillText(cueNumStr, dockX + dockW - 22, dockY + 58);
+
+    const totalSec = getTotalEstSec(baseRate);
+    const elapsedSec = getElapsedSec(currentIdx, isPlaying ? cueFrac : 0);
+    const pct = clamp(elapsedSec / totalSec, 0, 1);
+
+    const railX = dockX + 18, railY = dockY + dockH - 11, railW = dockW - 36, railH = 4;
+    roundRectPath(railX, railY, railW, railH, 2);
+    ctx.fillStyle = "rgba(255, 255, 255, 0.14)";
+    ctx.fill();
+
+    if (pct > 0) {
+      const fillW = Math.max(4, railW * pct);
+      const rg = ctx.createLinearGradient(railX, railY, railX + railW, railY);
+      rg.addColorStop(0, "#2DD4BF");
+      rg.addColorStop(0.55, "#F59E0B");
+      rg.addColorStop(1, "#E24D45");
+      roundRectPath(railX, railY, fillW, railH, 2);
+      ctx.fillStyle = rg;
+      ctx.fill();
+    }
+
+    ctx.restore();
+
+    scrubberFill.style.width = (pct * 100).toFixed(2) + "%";
+    timeLabel.textContent = formatTime(elapsedSec) + " / " + formatTime(totalSec);
+  }
+
+  function renderFrame(now) {
+    const cue = CUES[currentIdx];
+    const cueDur = estCueMs(cue, baseRate);
+    const cueFrac = isPlaying ? clamp((now - cueStartTime) / cueDur, 0, 1) : 0;
+
+    drawStudioBackground();
+    drawTopEditorialHeader(cue);
+
+    const transRaw = (now - transitionStart) / TRANSITION_MS;
+    if (departingCue && transRaw >= 0 && transRaw < 1) {
+      const t = easeInOutCubic(transRaw);
+      const outAlpha = 1 - t;
+      const inAlpha = easeOutCubic(transRaw);
+
+      ctx.save();
+      ctx.globalAlpha = outAlpha;
+      ctx.translate(W / 2 - transitionDir * t * 36, H / 2);
+      const outScale = 1 - t * 0.012;
+      ctx.scale(outScale, outScale);
+      ctx.translate(-W / 2, -H / 2);
+      renderSceneForCue(departingCue, departingLayerTimes || layerEnterTimes, transitionStart);
+      ctx.restore();
+
+      ctx.save();
+      ctx.globalAlpha = inAlpha;
+      ctx.translate(W / 2 + transitionDir * (1 - inAlpha) * 36, H / 2);
+      const inScale = 0.988 + 0.012 * inAlpha;
+      ctx.scale(inScale, inScale);
+      ctx.translate(-W / 2, -H / 2);
+      renderSceneForCue(cue, layerEnterTimes, now);
+      ctx.restore();
+    } else {
+      departingCue = null;
+      renderSceneForCue(cue, layerEnterTimes, now);
+    }
+
+    drawCinematicLowerThird(cue, now, cueFrac);
+    requestAnimationFrame(renderFrame);
+  }
+
+  initStaticUI();
+  enterCueVisuals(0, -1);
+  requestAnimationFrame(renderFrame);
+})();
+</script>
+</body>
+</html>

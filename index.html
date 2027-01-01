@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>ニュースで学ぶ JLPT N1文法｜観光庁2027年度予算案が過去最大に（2026.12.30）</title>
+<title>ニュースで学ぶ JLPT N1文法｜世界の富裕層旅行トレンド2027、日本が初の世界1位（2027.01.01）</title>
 <style>
   :root {
     --washi: #faf8f3;
@@ -591,6 +591,75 @@
   .t-jp { font-size: 14px; font-weight: 600; color: var(--indigo); }
   .t-zh { font-size: 12.5px; color: var(--slate); margin-top: 2px; }
 
+
+  /* N1 News Vocabulary Cards */
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    margin-bottom: 26px;
+  }
+  .v-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    background: #fffdf9;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    box-shadow: 0 2px 8px rgba(27, 42, 74, 0.03);
+  }
+  .v-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .v-word {
+    font-size: 16.5px;
+    font-weight: 800;
+    color: var(--indigo);
+  }
+  .v-read {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--teal);
+    background: var(--teal-soft);
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+  .v-zh {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--vermilion);
+  }
+  .v-ctx {
+    font-size: 12.5px;
+    color: var(--slate);
+    background: var(--surface-soft);
+    border-left: 3px solid var(--teal);
+    border-radius: 6px;
+    padding: 6px 9px;
+    line-height: 1.5;
+  }
+  .v-ctx mark {
+    background: rgba(30, 107, 100, 0.14);
+    color: var(--teal);
+    font-weight: 800;
+    padding: 0 2px;
+    border-radius: 3px;
+  }
+  .article-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--teal);
+    text-decoration: none;
+  }
+  .article-link:hover { text-decoration: underline; }
+
   /* Mobile-First Live Reading Card (Synced with Audio) */
   .mobile-live-card {
     display: none;
@@ -886,6 +955,14 @@
     .g-card { padding: 14px; }
     .g-name { font-size: 17px; }
     .g-note, .g-ex { font-size: 14.5px; }
+    .vocab-grid {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .v-card { padding: 12px; }
+    .v-word { font-size: 16px; }
+    .v-ctx { font-size: 13.5px; }
+
     .t-row {
       grid-template-columns: 46px 1fr;
       padding: 12px;
@@ -909,7 +986,7 @@
       <div>
         <div class="brand-kicker">JAPANESE EDITORIAL STUDIO</div>
         <h1 class="brand-title">ニュースで学ぶ JLPT N1文法</h1>
-        <div class="brand-sub">観光庁2027年度予算案が過去最大に（2026.12.30）｜N2 → N1 漢字イメージ講義</div>
+        <div class="brand-sub">世界の富裕層旅行トレンド2027・日本初の世界1位（2027.01.01）｜N2 → N1 漢字イメージ講義</div>
       </div>
     </div>
     <div class="export-actions">
@@ -986,18 +1063,25 @@
 
   <details class="notes-details" open>
     <summary class="notes-summary">
-      <span>📖 講義ノート・例文一覧（漢字イメージ・接続・全文スクリプト）</span>
+      <span>📖 講義ノート・例文・N1単語一覧（漢字イメージ・接続・語彙・全文スクリプト）</span>
       <span class="summary-chevron">▼</span>
     </summary>
     <div class="notes-body">
       <div class="article-banner">
-        <div class="article-source">トラベルボイス（Travel Voice） / 観光庁（2026-12-25 閣議決定）</div>
-        <div class="article-title">観光庁の2027年度予算案、過去最大の1840億5700万円に（国際観光旅客税の引き上げを通年適用）</div>
-        <div class="article-zh">觀光廳2027年度預算案達史上最高1840億5700萬日圓（國際觀光旅客稅調漲全年適用・擴大過度旅遊對策）</div>
+        <div class="article-source">トラベルボイス（Travel Voice） / ヴァーチュオソ調査（2027-01-01 配信）</div>
+        <div class="article-title">世界の富裕層旅行トレンド2027、日本が初めて人気旅行先1位、都市別では東京・京都がツートップ</div>
+        <div class="article-zh">2027 全球富裕層旅遊趨勢調查：日本首度超越義大利奪下世界第 1 名，東京與京都包辦城市前兩名，75% 顧問看好需求擴大</div>
+        <a class="article-link" href="https://www.travelvoice.jp/20270101-161074" target="_blank" rel="noopener noreferrer">🔗 原文記事を確認する ↗</a>
       </div>
 
       <h2 class="section-h">今日のN1文法 4選（漢字一字で整理）</h2>
       <div class="grammar-grid" id="grammarGrid"></div>
+
+      <h2 class="section-h">
+        <span>ニュース原文精選 N1 単語 14選</span>
+        <span style="font-size:12px;font-weight:600;color:var(--slate);">読み方・意味・記事原文の文脈</span>
+      </h2>
+      <div class="vocab-grid" id="vocabGrid"></div>
 
       <h2 class="section-h">
         <span>全文スクリプト（クリックでその場面から再生）</span>
@@ -1025,285 +1109,651 @@
   const SCRIPT_DATA = {
     "meta": {
       "title": "ニュースで学ぶ JLPT N1文法",
-      "subtitle": "観光庁2027年度予算案が過去最大に（2026.12.30）",
-      "source": "トラベルボイス（Travel Voice） / 観光庁（2026-12-25 閣議決定）",
-      "articleTitle": "観光庁の2027年度予算案、過去最大の1840億5700万円に",
+      "subtitle": "世界の富裕層旅行トレンド2027・日本初の世界1位（2027.01.01）",
+      "source": "トラベルボイス / ヴァーチュオソ調査（2027-01-01 配信）",
+      "articleTitle": "世界の富裕層旅行トレンド2027、日本が初めて人気旅行先1位",
       "targetLevel": "N2 → N1",
       "defaultRate": 0.95,
-      "estimatedDurationSec": 165,
+      "estimatedDurationSec": 170,
       "chapters": [
-        { "ch": 0, "title": "導入・今日のニュース", "kanji": "" },
-        { "ch": 1, "title": "① 〜を踏まえ【踏】", "kanji": "踏" },
-        { "ch": 2, "title": "② 〜を背景に【背】", "kanji": "背" },
-        { "ch": 3, "title": "③ 〜べく【可】", "kanji": "可" },
-        { "ch": 4, "title": "④ 〜んがため【為】", "kanji": "為" },
-        { "ch": 5, "title": "まとめ・復習", "kanji": "" }
+        {
+          "ch": 0,
+          "title": "導入・今日のニュース",
+          "kanji": ""
+        },
+        {
+          "ch": 1,
+          "title": "① 〜にとどまらず【留】",
+          "kanji": "留"
+        },
+        {
+          "ch": 2,
+          "title": "② 〜のみならず【唯】",
+          "kanji": "唯"
+        },
+        {
+          "ch": 3,
+          "title": "③ 〜と相まって【相】",
+          "kanji": "相"
+        },
+        {
+          "ch": 4,
+          "title": "④ 〜にひきかえ【引】",
+          "kanji": "引"
+        },
+        {
+          "ch": 5,
+          "title": "まとめ・復習",
+          "kanji": ""
+        }
       ]
     },
+    "vocab": [
+      {
+        "word": "富裕層",
+        "read": "ふゆうそう",
+        "zh": "富裕階層、高資產客群",
+        "ctx": "2027年の富裕層旅行トレンド予測を発表した",
+        "key": "富裕層"
+      },
+      {
+        "word": "強気",
+        "read": "つよき",
+        "zh": "看多、樂觀強勢",
+        "ctx": "2027年の市場については、過去3年で最も強気な見通しが示された",
+        "key": "強気"
+      },
+      {
+        "word": "擁する",
+        "read": "ようする",
+        "zh": "擁有、旗下具備（據點／人才）",
+        "ctx": "世界58カ国に1200超の拠点と2万人超の旅行アドバイザーを擁し",
+        "key": "擁し"
+      },
+      {
+        "word": "提携",
+        "read": "ていけい",
+        "zh": "合作、結盟",
+        "ctx": "2800のホテル・リゾートやクルーズ会社、航空会社などと提携する",
+        "key": "提携"
+      },
+      {
+        "word": "横ばい",
+        "read": "よこばい",
+        "zh": "持平、無明顯增減",
+        "ctx": "横ばいとの回答は4分の1未満（23％）にとどまった",
+        "key": "横ばい"
+      },
+      {
+        "word": "旺盛",
+        "read": "おうせい",
+        "zh": "旺盛、熱絡充沛",
+        "ctx": "こうした旺盛な意欲のなかでも、価格に見合う価値と安全性が重視される",
+        "key": "旺盛"
+      },
+      {
+        "word": "見合う",
+        "read": "みあう",
+        "zh": "相稱、值回票價",
+        "ctx": "価格に見合う価値と安全性がこれまで以上に重視されている",
+        "key": "見合う"
+      },
+      {
+        "word": "受け皿",
+        "read": "うけざら",
+        "zh": "承接去處、容納需求的載體",
+        "ctx": "こうした需要の受け皿として、ベトナム、エジプト、トルコなどが注目されている",
+        "key": "受け皿"
+      },
+      {
+        "word": "嗜好",
+        "read": "しこう",
+        "zh": "嗜好、個人品味傾向",
+        "ctx": "旅行者一人ひとりの嗜好に応える個別体験への需要も拡大している",
+        "key": "嗜好"
+      },
+      {
+        "word": "節目",
+        "read": "ふしめ",
+        "zh": "里程碑、人生重要節點",
+        "ctx": "旅行の動機でも「人生の節目を祝う」が1位に入った",
+        "key": "節目"
+      },
+      {
+        "word": "研さん",
+        "read": "けんさん（研鑽）",
+        "zh": "鑽研、深造精進",
+        "ctx": "旅行の動機でも「自己研さん・学び」（8位）が挙がった",
+        "key": "研さん"
+      },
+      {
+        "word": "希少性",
+        "read": "きしょうせい",
+        "zh": "稀缺性、珍稀價值",
+        "ctx": "さらに高水準のサービスや希少性を求めるウルトララグジュアリー旅行",
+        "key": "希少性"
+      },
+      {
+        "word": "根強い",
+        "read": "ねづよい",
+        "zh": "根深蒂固、歷久不衰",
+        "ctx": "富裕層市場ではクルーズ人気も根強い",
+        "key": "根強い"
+      },
+      {
+        "word": "見いだす",
+        "read": "みいだす（見出す）",
+        "zh": "發掘、找出（價值／意義）",
+        "ctx": "旅行者が何に価値を見いだすかは多様化している",
+        "key": "見いだす"
+      }
+    ],
     "cues": [
       {
-        "id": 1, "ch": 0, "chTitle": "導入・今日のニュース", "layer": 1,
-        "kanji": "", "kanjiNote": "", "grammar": "", "reading": "", "conn": "", "nuance": "",
-        "example": "観光庁の2027年度予算案、過去最大の1840億5700万円に（国際観光旅客税の引き上げを通年適用）",
-        "exKey": "過去最大の1840億5700万円",
-        "exZh": "觀光廳2027年度預算案達史上最高1840億5700萬日圓（國際觀光旅客稅調漲全年適用）",
+        "id": 1,
+        "ch": 0,
+        "chTitle": "導入・今日のニュース",
+        "layer": 1,
+        "kanji": "",
+        "kanjiNote": "",
+        "grammar": "",
+        "reading": "",
+        "conn": "",
+        "nuance": "",
+        "example": "世界の富裕層旅行トレンド2027、日本が初めて人気旅行先1位、都市別では東京・京都がツートップ",
+        "exKey": "日本が初めて人気旅行先1位",
+        "exZh": "2027 全球富裕層旅遊趨勢：日本首次奪世界人氣第 1 名，東京・京都包辦前兩名",
         "diff": "",
-        "jp": "皆さん、こんにちは。今日も最新の観光ニュースを使って、N1文法を、漢字からスッキリ整理していきましょう。",
-        "zh": "大家好！今天也用最新觀光新聞，從漢字輕鬆整理 N1 文法吧。",
-        "tone": "warm", "rateOffset": 0.02, "pitchOffset": 0.04, "pauseAfterMs": 480
+        "jp": "皆さん、あけましておめでとうございます。二〇二七年の初日も、最新の観光ニュースを使って、N1文法を漢字一字からスッキリ整理しましょう。",
+        "zh": "大家新年快樂！2027 年第一天也用最新觀光新聞，從漢字一字整理 N1 文法吧。",
+        "tone": "warm",
+        "rateOffset": 0.02,
+        "pitchOffset": 0.04,
+        "pauseAfterMs": 480
       },
       {
-        "id": 2, "ch": 0, "chTitle": "導入・今日のニュース", "layer": 2,
-        "kanji": "", "kanjiNote": "",
-        "grammar": "今日の4文法：踏・背・可・為",
-        "reading": "を踏まえ ／ を背景に ／ べく ／ んがため",
+        "id": 2,
+        "ch": 0,
+        "chTitle": "導入・今日のニュース",
+        "layer": 2,
+        "kanji": "",
+        "kanjiNote": "",
+        "grammar": "今日の4文法：留・唯・相・引",
+        "reading": "にとどまらず ／ のみならず ／ と相まって ／ にひきかえ",
         "conn": "漢字一字のイメージで整理",
-        "nuance": "混同しやすい2組のN1類義表現を、論理の違いから丁寧に確認します",
-        "example": "観光庁の2027年度予算案、過去最大の1840億5700万円に（国際観光旅客税の引き上げを通年適用）",
-        "exKey": "過去最大の1840億5700万円",
-        "exZh": "トラベルボイス（Travel Voice） / 観光庁（2026-12-25 閣議決定）",
+        "nuance": "範囲の拡大と項目並列、相乗効果と鮮明な対比という2組のN1文法を比べます",
+        "example": "世界の富裕層旅行トレンド2027、日本が初めて人気旅行先1位、都市別では東京・京都がツートップ",
+        "exKey": "日本が初めて人気旅行先1位",
+        "exZh": "トラベルボイス（Travel Voice） / ヴァーチュオソ調査（2027-01-01 配信）",
         "diff": "",
-        "jp": "今日のテーマは、過去最大となった、観光庁の2027年度予算案です。よく似た二組、四つのN1文法を比べてみますよ。",
-        "zh": "今天主題是創歷史新高的觀光廳2027年度預算案，比較兩組共四個文法。",
-        "tone": "explain", "rateOffset": 0.0, "pitchOffset": 0.01, "pauseAfterMs": 720
+        "jp": "今日のテーマは、世界の富裕層旅行トレンド調査です。日本が史上初めて世界一位に輝いたニュースから、四つのN1文法を学びますよ。",
+        "zh": "今天主題是全球富裕層旅遊趨勢調查，從日本史上首度登頂的新聞學習四個 N1 文法。",
+        "tone": "explain",
+        "rateOffset": 0.0,
+        "pitchOffset": 0.01,
+        "pauseAfterMs": 720
       },
       {
-        "id": 3, "ch": 1, "chTitle": "① 〜を踏まえ【踏】", "layer": 1,
-        "kanji": "踏", "kanjiNote": "事実や状況変化をしっかり踏んで土台にする",
-        "grammar": "", "reading": "", "conn": "", "nuance": "",
-        "example": "", "exKey": "", "exZh": "", "diff": "",
-        "jp": "まず一つ目は、「ふむ」の「踏」を使う、「を踏まえ」です。足で地面を、ぐっと踏みしめて土台にするイメージですね。",
-        "zh": "第一個是使用「踏實、踩踏」之「踏」字的「を踏まえ」，代表作為依據。",
-        "tone": "explain", "rateOffset": -0.02, "pitchOffset": 0.01, "pauseAfterMs": 480
-      },
-      {
-        "id": 4, "ch": 1, "chTitle": "① 〜を踏まえ【踏】", "layer": 2,
-        "kanji": "踏", "kanjiNote": "事実や状況変化をしっかり踏んで土台にする",
-        "grammar": "〜を踏まえ", "reading": "〜をふまえ ／ 〜をふまえて", "conn": "名詞 ＋ を踏まえ（て）",
-        "nuance": "既知の事実や状況変化を根拠・土台にして、次の判断や計画を導く",
-        "example": "", "exKey": "", "exZh": "", "diff": "",
-        "jp": "名詞の後ろにつけて、すでにある事実や変化をしっかり根拠にして、次の判断や計画を決めるときに使う硬い表現です。",
-        "zh": "接在名詞後，表示以既有事實或變化為根據，進而做出判斷或計畫。",
-        "tone": "explain", "rateOffset": 0.0, "pitchOffset": -0.02, "pauseAfterMs": 520
-      },
-      {
-        "id": 5, "ch": 1, "chTitle": "① 〜を踏まえ【踏】", "layer": 3,
-        "kanji": "踏", "kanjiNote": "事実や状況変化をしっかり踏んで土台にする",
-        "grammar": "〜を踏まえ", "reading": "〜をふまえ ／ 〜をふまえて", "conn": "名詞 ＋ を踏まえ（て）",
-        "nuance": "既知の事実や状況変化を根拠・土台にして、次の判断や計画を導く",
-        "example": "旅客税引き上げの通年適用を踏まえ、財源の大半が観光対策に充てられた。",
-        "exKey": "通年適用を踏まえ",
-        "exZh": "考量旅客稅調漲全年適用，財源大半撥用於觀光對策。",
+        "id": 3,
+        "ch": 1,
+        "chTitle": "① 〜にとどまらず【留】",
+        "layer": 1,
+        "kanji": "留",
+        "kanjiNote": "一つの枠に留まらず外へ大きく広がる",
+        "grammar": "",
+        "reading": "",
+        "conn": "",
+        "nuance": "",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
         "diff": "",
-        "jp": "実際の記事に合う文を見てみましょう。旅客税引き上げの通年適用を踏まえ、財源の大半が、観光対策に充てられた。",
-        "zh": "看例句：「考量旅客稅調漲全年適用，財源大半撥用於觀光對策。」",
-        "tone": "example", "rateOffset": -0.05, "pitchOffset": -0.01, "pauseAfterMs": 720
+        "jp": "まず一つ目は、「とどまる」の「留」を使う、「にとどまらず」です。ひとつの枠の中に留まらず、外へぐんぐん広がるイメージですね。",
+        "zh": "第一個是使用「留」字的「にとどまらず」，不停留在框架內、向外持續擴散。",
+        "tone": "explain",
+        "rateOffset": -0.02,
+        "pitchOffset": 0.01,
+        "pauseAfterMs": 480
       },
       {
-        "id": 6, "ch": 1, "chTitle": "① 〜を踏まえ【踏】", "layer": 4,
-        "kanji": "踏", "kanjiNote": "事実や状況変化をしっかり踏んで土台にする",
-        "grammar": "〜を踏まえ", "reading": "〜をふまえ ／ 〜をふまえて", "conn": "名詞 ＋ を踏まえ（て）",
-        "nuance": "既知の事実や状況変化を根拠・土台にして、次の判断や計画を導く",
-        "example": "旅客税引き上げの通年適用を踏まえ、財源の大半が観光対策に充てられた。",
-        "exKey": "通年適用を踏まえ",
-        "exZh": "考量旅客稅調漲全年適用，財源大半撥用於觀光對策。",
+        "id": 4,
+        "ch": 1,
+        "chTitle": "① 〜にとどまらず【留】",
+        "layer": 2,
+        "kanji": "留",
+        "kanjiNote": "一つの枠に留まらず外へ大きく広がる",
+        "grammar": "〜にとどまらず",
+        "reading": "〜にとどまらず ／ 〜にとどまらない",
+        "conn": "名詞・動詞辞書形 ＋ にとどまらず",
+        "nuance": "ある範囲や段階だけに収まらず、さらに広い領域へと発展・波及する",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
         "diff": "",
-        "jp": "通年適用という前提を、しっかり足場にしたからこそ、予算配分が決まった、という意識的な判断が見えますよね。",
-        "zh": "正因踩穩全年適用這項前提，才決定了預算分配，展現明確的判斷依據。",
-        "tone": "warm", "rateOffset": 0.02, "pitchOffset": 0.02, "pauseAfterMs": 460
+        "jp": "名詞や動詞の辞書形につけて、ある範囲や段階だけに収まらず、さらに広い分野へ広がっていくことを表す、ニュース定番の表現です。",
+        "zh": "接名詞或動詞辭書形，表示不侷限於某範圍，進一步向更廣領域擴展的定番表現。",
+        "tone": "explain",
+        "rateOffset": 0.0,
+        "pitchOffset": -0.02,
+        "pauseAfterMs": 520
       },
       {
-        "id": 7, "ch": 1, "chTitle": "① 〜を踏まえ【踏】", "layer": 4,
-        "kanji": "踏", "kanjiNote": "事実や状況変化をしっかり踏んで土台にする",
-        "grammar": "〜を踏まえ", "reading": "〜をふまえ ／ 〜をふまえて", "conn": "名詞 ＋ を踏まえ（て）",
-        "nuance": "既知の事実や状況変化を根拠・土台にして、次の判断や計画を導く",
-        "example": "旅客税引き上げの通年適用を踏まえ、財源の大半が観光対策に充てられた。",
-        "exKey": "通年適用を踏まえ",
-        "exZh": "考量旅客稅調漲全年適用，財源大半撥用於觀光對策。",
+        "id": 5,
+        "ch": 1,
+        "chTitle": "① 〜にとどまらず【留】",
+        "layer": 3,
+        "kanji": "留",
+        "kanjiNote": "一つの枠に留まらず外へ大きく広がる",
+        "grammar": "〜にとどまらず",
+        "reading": "〜にとどまらず ／ 〜にとどまらない",
+        "conn": "名詞・動詞辞書形 ＋ にとどまらず",
+        "nuance": "ある範囲や段階だけに収まらず、さらに広い領域へと発展・波及する",
+        "example": "日本の人気は東京や京都にとどまらず、家族旅行や一人旅など幅広いカテゴリーへと広がっている。",
+        "exKey": "東京や京都にとどまらず",
+        "exZh": "日本的人氣不僅止於東京與京都，更擴展至家族旅行與獨旅等廣泛類別。",
         "diff": "",
-        "jp": "では、声に出して読んでみましょう。通年適用を踏まえ、財源の大半が充てられた。",
-        "zh": "請跟著唸一次：「通年適用を踏まえ、財源の大半が充てられた。」",
-        "tone": "emphasis", "rateOffset": -0.06, "pitchOffset": 0.01, "pauseAfterMs": 820
+        "jp": "記事の内容に合う例文を見てみましょう。日本の人気は東京や京都にとどまらず、家族旅行や一人旅など幅広いカテゴリーへと広がっている。",
+        "zh": "看例句：「日本的人氣不僅止於東京與京都，更擴展至家族旅行與獨旅等廣泛類別。」",
+        "tone": "example",
+        "rateOffset": -0.05,
+        "pitchOffset": -0.01,
+        "pauseAfterMs": 720
       },
       {
-        "id": 8, "ch": 2, "chTitle": "② 〜を背景に【背】", "layer": 1,
-        "kanji": "背", "kanjiNote": "後ろに広がる大きな社会状況や長期の流れ",
-        "grammar": "", "reading": "", "conn": "", "nuance": "",
-        "example": "", "exKey": "", "exZh": "", "diff": "",
-        "jp": "続いて二つ目は、「せなか」の「背」を使う、「を背景に」です。出来事の後ろに広がる、大きな景色を思い浮かべましょう。",
-        "zh": "第二個是使用「背景」之「背」字的「を背景に」，想像背後寬廣的大環境。",
-        "tone": "explain", "rateOffset": -0.02, "pitchOffset": 0.01, "pauseAfterMs": 480
-      },
-      {
-        "id": 9, "ch": 2, "chTitle": "② 〜を背景に【背】", "layer": 2,
-        "kanji": "背", "kanjiNote": "後ろに広がる大きな社会状況や長期の流れ",
-        "grammar": "〜を背景に", "reading": "〜をはいけいに", "conn": "名詞 ＋ を背景に（して）",
-        "nuance": "ある変化の裏側にある、広い社会状況や長期的な要因を客観的に示す",
-        "example": "", "exKey": "", "exZh": "", "diff": "",
-        "jp": "名詞につけて、ある現象の裏側にある、広い社会の流れや大きな環境を、原因や理由として客観的に伝える表現です。",
-        "zh": "接名詞，客觀說明某現象背後寬廣的社會趨勢或整體環境因素。",
-        "tone": "explain", "rateOffset": 0.0, "pitchOffset": -0.02, "pauseAfterMs": 500
-      },
-      {
-        "id": 10, "ch": 2, "chTitle": "② 〜を背景に【背】", "layer": 3,
-        "kanji": "背", "kanjiNote": "後ろに広がる大きな社会状況や長期の流れ",
-        "grammar": "〜を背景に", "reading": "〜をはいけいに", "conn": "名詞 ＋ を背景に（して）",
-        "nuance": "ある変化の裏側にある、広い社会状況や長期的な要因を客観的に示す",
-        "example": "国際観光旅客税の引き上げを背景に、観光庁の予算案は過去最大規模に達した。",
-        "exKey": "引き上げを背景に",
-        "exZh": "在國際觀光旅客稅調漲的背景下，觀光廳預算案創下歷史最大規模。",
+        "id": 6,
+        "ch": 1,
+        "chTitle": "① 〜にとどまらず【留】",
+        "layer": 4,
+        "kanji": "留",
+        "kanjiNote": "一つの枠に留まらず外へ大きく広がる",
+        "grammar": "〜にとどまらず",
+        "reading": "〜にとどまらず ／ 〜にとどまらない",
+        "conn": "名詞・動詞辞書形 ＋ にとどまらず",
+        "nuance": "ある範囲や段階だけに収まらず、さらに広い領域へと発展・波及する",
+        "example": "日本の人気は東京や京都にとどまらず、家族旅行や一人旅など幅広いカテゴリーへと広がっている。",
+        "exKey": "東京や京都にとどまらず",
+        "exZh": "日本的人氣不僅止於東京與京都，更擴展至家族旅行與獨旅等廣泛類別。",
         "diff": "",
-        "jp": "例文を聞いてみましょう。国際観光旅客税の引き上げを背景に、観光庁の予算案は、過去最大規模に達した。",
-        "zh": "聽例句：「在國際觀光旅客稅調漲的背景下，觀光廳預算案創史上最大規模。」",
-        "tone": "example", "rateOffset": -0.05, "pitchOffset": -0.01, "pauseAfterMs": 720
+        "jp": "なお、記事の原文では「横ばいとの回答は二十三パーセントにとどまった」という肯定の形も使われていました。セットで押さえましょう。",
+        "zh": "另外原文也用了肯定形「23%にとどまった（僅止於23%）」，一起記起來吧。",
+        "tone": "warm",
+        "rateOffset": 0.02,
+        "pitchOffset": 0.02,
+        "pauseAfterMs": 460
       },
       {
-        "id": 11, "ch": 2, "chTitle": "② 〜を背景に【背】", "layer": 4,
-        "kanji": "背", "kanjiNote": "後ろに広がる大きな社会状況や長期の流れ",
-        "grammar": "〜を背景に", "reading": "〜をはいけいに", "conn": "名詞 ＋ を背景に（して）",
-        "nuance": "ある変化の裏側にある、広い社会状況や長期的な要因を客観的に示す",
-        "example": "国際観光旅客税の引き上げを背景に、観光庁の予算案は過去最大規模に達した。",
-        "exKey": "引き上げを背景に",
-        "exZh": "在國際觀光旅客稅調漲的背景下，觀光廳預算案創下歷史最大規模。",
-        "diff": "を踏まえ＝判断の土台（意識的根拠） ／ を背景に＝裏側の大きな潮流（客観環境）",
-        "jp": "ここで、ちょっと比べてみましょう。さっきの「を踏まえ」とは、どこが違うでしょうか。",
-        "zh": "這裡比較一下，它和剛才的「を踏まえ」有什麼不同呢？",
-        "tone": "warm", "rateOffset": 0.02, "pitchOffset": 0.04, "pauseAfterMs": 650
-      },
-      {
-        "id": 12, "ch": 2, "chTitle": "② 〜を背景に【背】", "layer": 4,
-        "kanji": "背", "kanjiNote": "後ろに広がる大きな社会状況や長期の流れ",
-        "grammar": "〜を背景に", "reading": "〜をはいけいに", "conn": "名詞 ＋ を背景に（して）",
-        "nuance": "ある変化の裏側にある、広い社会状況や長期的な要因を客観的に示す",
-        "example": "国際観光旅客税の引き上げを背景に、観光庁の予算案は過去最大規模に達した。",
-        "exKey": "引き上げを背景に",
-        "exZh": "在國際觀光旅客税調漲的背景下，觀光廳預算案創下歷史最大規模。",
-        "diff": "を踏まえ＝判断の土台（意識的根拠） ／ を背景に＝裏側の大きな潮流（客観環境）",
-        "jp": "意識的な判断の土台なら「を踏まえ」、裏側に広がる大きな潮流なら「を背景に」。この視点で区別できますよ。",
-        "zh": "主動判斷的依據用「を踏まえ」，背後大潮流用「を背景に」。",
-        "tone": "emphasis", "rateOffset": -0.03, "pitchOffset": 0.01, "pauseAfterMs": 800
-      },
-      {
-        "id": 13, "ch": 3, "chTitle": "③ 〜べく【可】", "layer": 1,
-        "kanji": "可", "kanjiNote": "漢文の「べし」＝そうするのが妥当な目的",
-        "grammar": "", "reading": "", "conn": "", "nuance": "",
-        "example": "", "exKey": "", "exZh": "", "diff": "",
-        "jp": "さあ、三つ目は「可」という漢字です。漢文で「べし」と読むように、そうするのが妥当だ、目指すべきだ、という意味が込められています。",
-        "zh": "第三個是「可」字，源於漢文訓讀「べし」，蘊含理當達成的目的之意。",
-        "tone": "explain", "rateOffset": -0.02, "pitchOffset": 0.0, "pauseAfterMs": 480
-      },
-      {
-        "id": 14, "ch": 3, "chTitle": "③ 〜べく【可】", "layer": 2,
-        "kanji": "可", "kanjiNote": "漢文の「べし」＝そうするのが妥当な目的",
-        "grammar": "〜べく", "reading": "〜べく ／ する→すべく", "conn": "動詞辞書形 ＋ べく（同一主語）",
-        "nuance": "明確で妥当な目的・意図を達成するため、主体的に行動をとる（書面語）",
-        "example": "", "exKey": "", "exZh": "", "diff": "",
-        "jp": "動詞の辞書形につけて、「する」は「すべく」にします。前と後ろで同じ主語が、明確な目的のために動く硬い書き言葉です。",
-        "zh": "接動詞辭書形（する→すべく），表示同一主語為明確目的採取行動。",
-        "tone": "explain", "rateOffset": 0.0, "pitchOffset": -0.02, "pauseAfterMs": 500
-      },
-      {
-        "id": 15, "ch": 3, "chTitle": "③ 〜べく【可】", "layer": 3,
-        "kanji": "可", "kanjiNote": "漢文の「べし」＝そうするのが妥当な目的",
-        "grammar": "〜べく", "reading": "〜べく ／ する→すべく", "conn": "動詞辞書形 ＋ べく（同一主語）",
-        "nuance": "明確で妥当な目的・意図を達成するため、主体的に行動をとる（書面語）",
-        "example": "誘客と住民生活の質を両立させるべく、236億円の対策費が計上された。",
-        "exKey": "両立させるべく",
-        "exZh": "為了兼顧招攬旅客與居民生活品質，政府編列了236億日圓對策經費。",
+        "id": 7,
+        "ch": 1,
+        "chTitle": "① 〜にとどまらず【留】",
+        "layer": 4,
+        "kanji": "留",
+        "kanjiNote": "一つの枠に留まらず外へ大きく広がる",
+        "grammar": "〜にとどまらず",
+        "reading": "〜にとどまらず ／ 〜にとどまらない",
+        "conn": "名詞・動詞辞書形 ＋ にとどまらず",
+        "nuance": "ある範囲や段階だけに収まらず、さらに広い領域へと発展・波及する",
+        "example": "日本の人気は東京や京都にとどまらず、家族旅行や一人旅など幅広いカテゴリーへと広がっている。",
+        "exKey": "東京や京都にとどまらず",
+        "exZh": "日本的人氣不僅止於東京與京都，更擴展至家族旅行與獨旅等廣泛類別。",
         "diff": "",
-        "jp": "ニュースではこう使えます。誘客と住民生活の質を両立させるべく、236億円の対策費が計上された。",
-        "zh": "新聞用法：「為了兼顧招攬旅客與居民生活品質，編列236億日圓對策經費。」",
-        "tone": "example", "rateOffset": -0.05, "pitchOffset": -0.01, "pauseAfterMs": 720
+        "jp": "では、声に出して読んでみましょう。日本の人気は東京や京都にとどまらず、幅広い分野へ広がっている。",
+        "zh": "請跟著唸一次：「日本の人気は東京や京都にとどまらず、幅広い分野へ広がっている。」",
+        "tone": "emphasis",
+        "rateOffset": -0.06,
+        "pitchOffset": 0.01,
+        "pauseAfterMs": 820
       },
       {
-        "id": 16, "ch": 3, "chTitle": "③ 〜べく【可】", "layer": 4,
-        "kanji": "可", "kanjiNote": "漢文の「べし」＝そうするのが妥当な目的",
-        "grammar": "〜べく", "reading": "〜べく ／ する→すべく", "conn": "動詞辞書形 ＋ べく（同一主語）",
-        "nuance": "明確で妥当な目的・意図を達成するため、主体的に行動をとる（書面語）",
-        "example": "誘客と住民生活の質を両立させるべく、236億円の対策費が計上された。",
-        "exKey": "両立させるべく",
-        "exZh": "為了兼顧招攬旅客與居民生活品質，政府編列了236億日圓對策經費。",
+        "id": 8,
+        "ch": 2,
+        "chTitle": "② 〜のみならず【唯】",
+        "layer": 1,
+        "kanji": "唯",
+        "kanjiNote": "ただ一つに限定せず、別の要素も格調高く並べる",
+        "grammar": "",
+        "reading": "",
+        "conn": "",
+        "nuance": "",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
         "diff": "",
-        "jp": "新聞記事や、ビジネス文書で本当によく見ますね。では一緒に。両立させるべく、対策費を計上した。",
-        "zh": "在新聞與商務公文非常常見！一起唸：「両立させるべく、対策費を計上した。」",
-        "tone": "emphasis", "rateOffset": -0.04, "pitchOffset": 0.02, "pauseAfterMs": 820
+        "jp": "続いて二つ目は、「ただ一つ」を表す「唯」のイメージで覚える、「のみならず」です。Aだけではなく、Bも含めてしっかり並べる表現ですね。",
+        "zh": "第二個是用「唯」字聯想的「のみならず」，不侷限於 A，也鄭重並列 B。",
+        "tone": "explain",
+        "rateOffset": -0.02,
+        "pitchOffset": 0.01,
+        "pauseAfterMs": 480
       },
       {
-        "id": 17, "ch": 4, "chTitle": "④ 〜んがため【為】", "layer": 1,
-        "kanji": "為", "kanjiNote": "力を尽くして成し遂げる強い目的・覚悟",
-        "grammar": "", "reading": "", "conn": "", "nuance": "",
-        "example": "", "exKey": "", "exZh": "", "diff": "",
-        "jp": "いよいよ最後、四つ目は「ため」の「為」という漢字。強い覚悟で、力を尽くして成し遂げるイメージです。",
-        "zh": "最後第四個是「為」字，描繪傾注全力、懷抱覺悟完成目標的意象。",
-        "tone": "explain", "rateOffset": -0.02, "pitchOffset": 0.01, "pauseAfterMs": 480
-      },
-      {
-        "id": 18, "ch": 4, "chTitle": "④ 〜んがため【為】", "layer": 2,
-        "kanji": "為", "kanjiNote": "力を尽くして成し遂げる強い目的・覚悟",
-        "grammar": "〜んがため", "reading": "〜んがため ／ 〜んがために", "conn": "動詞ナイ形語幹 ＋ んがため（する→せんがため）",
-        "nuance": "非常な熱意や覚悟を込めて目指す、重厚で文語的な強い目的表現",
-        "example": "", "exKey": "", "exZh": "", "diff": "",
-        "jp": "動詞のナイ形の語幹につけ、「する」は「せんがため」となります。並々ならぬ努力や覚悟を示す、重厚な文語表現です。",
-        "zh": "接否定形語幹（する→せんがため），展現極大熱忱與覺悟的文言表現。",
-        "tone": "explain", "rateOffset": 0.0, "pitchOffset": -0.02, "pauseAfterMs": 500
-      },
-      {
-        "id": 19, "ch": 4, "chTitle": "④ 〜んがため【為】", "layer": 3,
-        "kanji": "為", "kanjiNote": "力を尽くして成し遂げる強い目的・覚悟",
-        "grammar": "〜んがため", "reading": "〜んがため ／ 〜んがために", "conn": "動詞ナイ形語幹 ＋ んがため（する→せんがため）",
-        "nuance": "非常な熱意や覚悟を込めて目指す、重厚で文語的な強い目的表現",
-        "example": "観光産業の持続可能性を守らんがため、省人化と観光DXへの投資が急がれている。",
-        "exKey": "守らんがため",
-        "exZh": "為了守護觀光產業的永續性，省人化與觀光DX投資正加速推動。",
+        "id": 9,
+        "ch": 2,
+        "chTitle": "② 〜のみならず【唯】",
+        "layer": 2,
+        "kanji": "唯",
+        "kanjiNote": "ただ一つに限定せず、別の要素も格調高く並べる",
+        "grammar": "〜のみならず",
+        "reading": "〜のみならず",
+        "conn": "名詞・普通形（な形・名詞はだ抜き）＋ のみならず",
+        "nuance": "「〜だけでなく、さらに〜も」を格調高く述べる書面語（後句に「も」と呼応）",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
         "diff": "",
-        "jp": "例文を見てみましょう。観光産業の持続可能性を守らんがため、省人化と観光ディーエックスへの投資が急がれている。",
-        "zh": "看例句：「為了守護觀光產業永續性，省人化與觀光DX投資正加速推動。」",
-        "tone": "example", "rateOffset": -0.05, "pitchOffset": -0.01, "pauseAfterMs": 740
+        "jp": "名詞や普通形の後ろにつけて、「〜だけでなく、さらに〜も」と丁寧に付け加える、論文や経済記事でよく使われる硬い書き言葉です。",
+        "zh": "接名詞或普通形，表「不僅僅是……連……也」，常見於論文與財經報導。",
+        "tone": "explain",
+        "rateOffset": 0.0,
+        "pitchOffset": -0.02,
+        "pauseAfterMs": 500
       },
       {
-        "id": 20, "ch": 4, "chTitle": "④ 〜んがため【為】", "layer": 4,
-        "kanji": "為", "kanjiNote": "力を尽くして成し遂げる強い目的・覚悟",
-        "grammar": "〜んがため", "reading": "〜んがため ／ 〜んがために", "conn": "動詞ナイ形語幹 ＋ んがため（する→せんがため）",
-        "nuance": "非常な熱意や覚悟を込めて目指す、重厚で文語的な強い目的表現",
-        "example": "観光産業の持続可能性を守らんがため、省人化と観光DXへの投資が急がれている。",
-        "exKey": "守らんがため",
-        "exZh": "為了守護觀光產業的永續性，省人化與觀光DX投資正加速推動。",
-        "diff": "べく＝合理的・実務的な目的（新聞頻出） ／ んがため＝覚悟と熱意の文語強調",
-        "jp": "合理的で実務的な目的が「べく」、強い覚悟や熱意を込めた強調が「んがため」。文章の重みの違いを感じてくださいね。",
-        "zh": "務實理性用「べく」，強烈覺悟強調用「んがため」，體會語氣份量差異。",
-        "tone": "emphasis", "rateOffset": -0.03, "pitchOffset": 0.02, "pauseAfterMs": 780
+        "id": 10,
+        "ch": 2,
+        "chTitle": "② 〜のみならず【唯】",
+        "layer": 3,
+        "kanji": "唯",
+        "kanjiNote": "ただ一つに限定せず、別の要素も格調高く並べる",
+        "grammar": "〜のみならず",
+        "reading": "〜のみならず",
+        "conn": "名詞・普通形（な形・名詞はだ抜き）＋ のみならず",
+        "nuance": "「〜だけでなく、さらに〜も」を格調高く述べる書面語（後句に「も」と呼応）",
+        "example": "富裕層は単に支出を増やすのみならず、価格に見合う価値や安全性もこれまで以上に重視している。",
+        "exKey": "支出を増やすのみならず",
+        "exZh": "富裕階層不僅僅是提高支出，更比以往重視與價格相稱的價值與安全性。",
+        "diff": "",
+        "jp": "例文を聞いてみましょう。富裕層は単に支出を増やすのみならず、価格に見合う価値や安全性も、これまで以上に重視している。",
+        "zh": "聽例句：「富裕層不僅提高支出，更比以往重視與價格相稱的價值與安全性。」",
+        "tone": "example",
+        "rateOffset": -0.05,
+        "pitchOffset": -0.01,
+        "pauseAfterMs": 720
       },
       {
-        "id": 21, "ch": 5, "chTitle": "まとめ・復習", "layer": 1,
-        "kanji": "踏・背", "kanjiNote": "を踏まえ＝判断の土台 ／ を背景に＝大きな潮流",
-        "grammar": "ペア①：意識的な根拠 vs 背景の潮流", "reading": "〜を踏まえ ／ 〜を背景に",
-        "conn": "", "nuance": "判断の足場にする根拠か、後ろ側に広がる大きな環境要因なのかを見極めよう",
-        "example": "", "exKey": "", "exZh": "",
-        "diff": "を踏まえ＝判断の土台（根拠） ／ を背景に＝裏側の大きな潮流",
-        "jp": "では最後に、今日の四つを復習しましょう。判断の土台が「を踏まえ」、裏側に広がる大きな潮流が「を背景に」。",
-        "zh": "最後複習：判斷依據是「を踏まえ」，背後大潮流是「を背景に」。",
-        "tone": "recap", "rateOffset": -0.02, "pitchOffset": 0.01, "pauseAfterMs": 580
+        "id": 11,
+        "ch": 2,
+        "chTitle": "② 〜のみならず【唯】",
+        "layer": 4,
+        "kanji": "唯",
+        "kanjiNote": "ただ一つに限定せず、別の要素も格調高く並べる",
+        "grammar": "〜のみならず",
+        "reading": "〜のみならず",
+        "conn": "名詞・普通形（な形・名詞はだ抜き）＋ のみならず",
+        "nuance": "「〜だけでなく、さらに〜も」を格調高く述べる書面語（後句に「も」と呼応）",
+        "example": "富裕層は単に支出を増やすのみならず、価格に見合う価値や安全性もこれまで以上に重視している。",
+        "exKey": "支出を増やすのみならず",
+        "exZh": "富裕階層不僅僅是提高支出，更比以往重視與價格相稱的價值與安全性。",
+        "diff": "にとどまらず＝枠を越えて広がる（範囲拡張） ／ のみならず＝Aに加えてBも並列（接続広い）",
+        "jp": "ここで、一つ目の「にとどまらず」と比べてみましょう。どちらも「だけでなく」に近いですが、どこが違うでしょうか。",
+        "zh": "這裡和第一個「にとどまらず」比一比，兩者都像「不僅」，差別在哪裡呢？",
+        "tone": "warm",
+        "rateOffset": 0.02,
+        "pitchOffset": 0.04,
+        "pauseAfterMs": 650
       },
       {
-        "id": 22, "ch": 5, "chTitle": "まとめ・復習", "layer": 2,
-        "kanji": "可・為", "kanjiNote": "べく＝実務的な目的 ／ んがため＝覚悟の目的",
-        "grammar": "ペア②：実務的な目的 vs 覚悟の目的", "reading": "〜べく ／ 〜んがため",
-        "conn": "", "nuance": "合理的に目指す実務的表現か、熱意と覚悟を込めた文語的強調なのかで区別しよう",
-        "example": "", "exKey": "", "exZh": "",
-        "diff": "べく＝合理的・実務的な目的 ／ んがため＝覚悟・熱意の文語強調",
-        "jp": "そして、実務的な目的が「べく」、強い覚悟を込めるのが「んがため」。漢字一字の軸で、しっかり整理できますね。",
-        "zh": "務實目的是「べく」，強烈覺悟是「んがため」，用漢字輕鬆分辨！",
-        "tone": "recap", "rateOffset": -0.02, "pitchOffset": 0.02, "pauseAfterMs": 640
+        "id": 12,
+        "ch": 2,
+        "chTitle": "② 〜のみならず【唯】",
+        "layer": 4,
+        "kanji": "唯",
+        "kanjiNote": "ただ一つに限定せず、別の要素も格調高く並べる",
+        "grammar": "〜のみならず",
+        "reading": "〜のみならず",
+        "conn": "名詞・普通形（な形・名詞はだ抜き）＋ のみならず",
+        "nuance": "「〜だけでなく、さらに〜も」を格調高く述べる書面語（後句に「も」と呼応）",
+        "example": "富裕層は単に支出を増やすのみならず、価格に見合う価値や安全性もこれまで以上に重視している。",
+        "exKey": "支出を増やすのみならず",
+        "exZh": "富裕階層不僅僅是提高支出，更比以往重視與價格相稱的價值與安全性。",
+        "diff": "にとどまらず＝枠を越えて広がる（範囲拡張） ／ のみならず＝Aに加えてBも並列（接続広い）",
+        "jp": "範囲の枠を突破して広がるのが「にとどまらず」、二つの要素を格調高く並べるのが「のみならず」。この違いを意識するとスッキリしますね。",
+        "zh": "突破框架擴展是「にとどまらず」，典雅並列兩要素是「のみならず」。",
+        "tone": "emphasis",
+        "rateOffset": -0.03,
+        "pitchOffset": 0.01,
+        "pauseAfterMs": 800
       },
       {
-        "id": 23, "ch": 5, "chTitle": "まとめ・復習", "layer": 3,
-        "kanji": "", "kanjiNote": "",
-        "grammar": "お疲れ様でした！", "reading": "今日も一歩、N1合格へ",
-        "conn": "", "nuance": "下の講義ノートで例文・接続・漢字イメージを復習できます",
-        "example": "", "exKey": "", "exZh": "", "diff": "",
-        "jp": "これからの旅行や出張で、観光ニュースを見かけたら、ぜひ思い出してくださいね。今日も最後まで、お疲れ様でした！",
-        "zh": "今後旅行或出差看到觀光新聞時不妨回想一下喔。今天辛苦了！",
-        "tone": "warm", "rateOffset": 0.01, "pitchOffset": 0.04, "pauseAfterMs": 850
+        "id": 13,
+        "ch": 3,
+        "chTitle": "③ 〜と相まって【相】",
+        "layer": 1,
+        "kanji": "相",
+        "kanjiNote": "複数要因が掛け合わさる相乗効果",
+        "grammar": "",
+        "reading": "",
+        "conn": "",
+        "nuance": "",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
+        "diff": "",
+        "jp": "さあ、三つ目は「あい」と読む「相」の漢字、「と相まって」です。二つの力が互いに掛け合わさり、より大きな結果を生むイメージです。",
+        "zh": "第三個是「相」字的「と相まって」，描繪兩股力量相輔相成產生加乘效應。",
+        "tone": "explain",
+        "rateOffset": -0.02,
+        "pitchOffset": 0.0,
+        "pauseAfterMs": 480
+      },
+      {
+        "id": 14,
+        "ch": 3,
+        "chTitle": "③ 〜と相まって【相】",
+        "layer": 2,
+        "kanji": "相",
+        "kanjiNote": "複数要因が掛け合わさる相乗効果",
+        "grammar": "〜と相まって",
+        "reading": "〜とあいまって",
+        "conn": "名詞 ＋ と相まって",
+        "nuance": "二つ以上の要素が互いに作用し合い、単独以上の大きな結果・効果を生み出す",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
+        "diff": "",
+        "jp": "名詞の後ろにつけて、複数の要因がうまく組み合わさることで、相乗効果が生まれることを表す、ビジネス報道で超大活躍の一語です。",
+        "zh": "接名詞，表示複數因素交互作用產生加乘效應，是商經新聞超高頻表達。",
+        "tone": "explain",
+        "rateOffset": 0.0,
+        "pitchOffset": -0.02,
+        "pauseAfterMs": 500
+      },
+      {
+        "id": 15,
+        "ch": 3,
+        "chTitle": "③ 〜と相まって【相】",
+        "layer": 3,
+        "kanji": "相",
+        "kanjiNote": "複数要因が掛け合わさる相乗効果",
+        "grammar": "〜と相まって",
+        "reading": "〜とあいまって",
+        "conn": "名詞 ＋ と相まって",
+        "nuance": "二つ以上の要素が互いに作用し合い、単独以上の大きな結果・効果を生み出す",
+        "example": "為替や物価への意識と相まって、体験の質と安全性を兼ね備えた日本への支持が一層高まった。",
+        "exKey": "意識と相まって",
+        "exZh": "與對匯率及物價的敏銳意識相輔相成，兼顧體驗品質與安全性的日本獲得更高支持。",
+        "diff": "",
+        "jp": "ニュースではこう使えます。為替や物価への意識と相まって、体験の質と安全性を兼ね備えた日本への支持が一層高まった。",
+        "zh": "新聞用法：「加上對匯率與物價的意識相輔相成，對日本的支持更上一層樓。」",
+        "tone": "example",
+        "rateOffset": -0.05,
+        "pitchOffset": -0.01,
+        "pauseAfterMs": 720
+      },
+      {
+        "id": 16,
+        "ch": 3,
+        "chTitle": "③ 〜と相まって【相】",
+        "layer": 4,
+        "kanji": "相",
+        "kanjiNote": "複数要因が掛け合わさる相乗効果",
+        "grammar": "〜と相まって",
+        "reading": "〜とあいまって",
+        "conn": "名詞 ＋ と相まって",
+        "nuance": "二つ以上の要素が互いに作用し合い、単独以上の大きな結果・効果を生み出す",
+        "example": "為替や物価への意識と相まって、体験の質と安全性を兼ね備えた日本への支持が一層高まった。",
+        "exKey": "意識と相まって",
+        "exZh": "與對匯率及物價的敏銳意識相輔相成，兼顧體驗品質與安全性的日本獲得更高支持。",
+        "diff": "",
+        "jp": "単なる足し算ではなく、掛け算の追い風を描くのがコツです。一緒に声に出しましょう。為替への意識と相まって、支持が一層高まった。",
+        "zh": "訣竅在於展現「乘法」般的順風加乘！一起唸：「為替への意識と相まって、支持が一層高まった。」",
+        "tone": "emphasis",
+        "rateOffset": -0.04,
+        "pitchOffset": 0.02,
+        "pauseAfterMs": 820
+      },
+      {
+        "id": 17,
+        "ch": 4,
+        "chTitle": "④ 〜にひきかえ【引】",
+        "layer": 1,
+        "kanji": "引",
+        "kanjiNote": "二つの状況を並べて鮮明な反差を引き出す",
+        "grammar": "",
+        "reading": "",
+        "conn": "",
+        "nuance": "",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
+        "diff": "",
+        "jp": "いよいよ最後、四つ目は「ひきかえる」の「引」を使う、「にひきかえ」です。二つの状況を並べて、はっきりとした対照を引き出すイメージですね。",
+        "zh": "最後第四個是用「引」字的「にひきかえ」，拉出兩種情況之間鮮明的對比落差。",
+        "tone": "explain",
+        "rateOffset": -0.02,
+        "pitchOffset": 0.01,
+        "pauseAfterMs": 480
+      },
+      {
+        "id": 18,
+        "ch": 4,
+        "chTitle": "④ 〜にひきかえ【引】",
+        "layer": 2,
+        "kanji": "引",
+        "kanjiNote": "二つの状況を並べて鮮明な反差を引き出す",
+        "grammar": "〜にひきかえ",
+        "reading": "〜にひきかえ ／ 〜にひきかえて",
+        "conn": "名詞・普通形＋の ＋ にひきかえ",
+        "nuance": "前の事柄とは正反対の状況を並べて対照し、大きな落差を際立たせる",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
+        "diff": "",
+        "jp": "名詞や「普通形＋の」の後ろにつけて、前の状況とはまるで正反対の姿を、驚きや強調を込めて対比するときに使います。",
+        "zh": "接名詞或「普通形＋の」，帶著強調或驚訝語氣強烈對比截然相反的兩面。",
+        "tone": "explain",
+        "rateOffset": 0.0,
+        "pitchOffset": -0.02,
+        "pauseAfterMs": 500
+      },
+      {
+        "id": 19,
+        "ch": 4,
+        "chTitle": "④ 〜にひきかえ【引】",
+        "layer": 3,
+        "kanji": "引",
+        "kanjiNote": "二つの状況を並べて鮮明な反差を引き出す",
+        "grammar": "〜にひきかえ",
+        "reading": "〜にひきかえ ／ 〜にひきかえて",
+        "conn": "名詞・普通形＋の ＋ にひきかえ",
+        "nuance": "前の事柄とは正反対の状況を並べて対照し、大きな落差を際立たせる",
+        "example": "横ばいとの回答が23％にとどまったのにひきかえ、全体の75％が富裕層旅行需要の拡大を予測している。",
+        "exKey": "とどまったのにひきかえ",
+        "exZh": "相較於持平回答僅止於 23%，整體有高達 75% 預測富裕層旅遊需求將擴大。",
+        "diff": "",
+        "jp": "例文を見てみましょう。横ばいとの回答が二十三パーセントにとどまったのにひきかえ、全体の七十五パーセントが需要の拡大を予測している。",
+        "zh": "看例句：「相較於持平回答僅止於 23%，整體有 75% 預測需求將持續擴大。」",
+        "tone": "example",
+        "rateOffset": -0.05,
+        "pitchOffset": -0.01,
+        "pauseAfterMs": 740
+      },
+      {
+        "id": 20,
+        "ch": 4,
+        "chTitle": "④ 〜にひきかえ【引】",
+        "layer": 4,
+        "kanji": "引",
+        "kanjiNote": "二つの状況を並べて鮮明な反差を引き出す",
+        "grammar": "〜にひきかえ",
+        "reading": "〜にひきかえ ／ 〜にひきかえて",
+        "conn": "名詞・普通形＋の ＋ にひきかえ",
+        "nuance": "前の事柄とは正反対の状況を並べて対照し、大きな落差を際立たせる",
+        "example": "横ばいとの回答が23％にとどまったのにひきかえ、全体の75％が富裕層旅行需要の拡大を予測している。",
+        "exKey": "とどまったのにひきかえ",
+        "exZh": "相較於持平回答僅止於 23%，整體有高達 75% 預測富裕層旅遊需求將擴大。",
+        "diff": "と相まって＝同方向の相乗効果（掛け算） ／ にひきかえ＝逆方向の鮮明対比（落差）",
+        "jp": "二つの力を合わせる「と相まって」と、逆のコントラストを際立たせる「にひきかえ」。対になる漢字の軸で覚えると忘れませんよ。",
+        "zh": "合力加乘用「と相まって」，強烈反差用「にひきかえ」，成對漢字軸超好記！",
+        "tone": "emphasis",
+        "rateOffset": -0.03,
+        "pitchOffset": 0.02,
+        "pauseAfterMs": 780
+      },
+      {
+        "id": 21,
+        "ch": 5,
+        "chTitle": "まとめ・復習",
+        "layer": 1,
+        "kanji": "留・唯",
+        "kanjiNote": "にとどまらず＝枠を越えて拡大 ／ のみならず＝AもBも並列",
+        "grammar": "ペア①：枠の突破 vs 格調高い並列",
+        "reading": "〜にとどまらず ／ 〜のみならず",
+        "conn": "",
+        "nuance": "範囲の枠を越えて広がるイメージか、二つの要素を丁寧に並べる表現かで見極めよう",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
+        "diff": "にとどまらず＝範囲・段階の拡大 ／ のみならず＝項目の格調高い並列追加",
+        "jp": "では最後に、今日の四つを復習しましょう。枠を越えて広がるのが「にとどまらず」、格調高く並べるのが「のみならず」。",
+        "zh": "最後複習：突破框架擴展是「にとどまらず」，典雅並列是「のみならず」。",
+        "tone": "recap",
+        "rateOffset": -0.02,
+        "pitchOffset": 0.01,
+        "pauseAfterMs": 580
+      },
+      {
+        "id": 22,
+        "ch": 5,
+        "chTitle": "まとめ・復習",
+        "layer": 2,
+        "kanji": "相・引",
+        "kanjiNote": "と相まって＝相乗効果 ／ にひきかえ＝鮮明な対比",
+        "grammar": "ペア②：掛け算の相乗 vs 鮮明な反差",
+        "reading": "〜と相まって ／ 〜にひきかえ",
+        "conn": "",
+        "nuance": "複数要因が掛け合わさって増幅するか、正反対の落差を際立たせるかで区別しよう",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
+        "diff": "と相まって＝複数要因の相乗効果 ／ にひきかえ＝正反対のコントラスト強調",
+        "jp": "そして、相乗効果を生むのが「と相まって」、鮮明な対比を描くのが「にひきかえ」。新年最初の一本、バッチリ整理できましたね。",
+        "zh": "相乘加乘是「と相まって」，鮮明對比是「にひきかえ」，新年第一課完美掌握！",
+        "tone": "recap",
+        "rateOffset": -0.02,
+        "pitchOffset": 0.02,
+        "pauseAfterMs": 640
+      },
+      {
+        "id": 23,
+        "ch": 5,
+        "chTitle": "まとめ・復習",
+        "layer": 3,
+        "kanji": "",
+        "kanjiNote": "",
+        "grammar": "お疲れ様でした！",
+        "reading": "2027年も一歩ずつ、N1合格へ",
+        "conn": "",
+        "nuance": "下の講義ノートで例文・接続・原文N1単語14選を復習できます",
+        "example": "",
+        "exKey": "",
+        "exZh": "",
+        "diff": "",
+        "jp": "二〇二七年も、毎日のニュースと一緒にN1合格へ一歩ずつ進んでいきましょう。今日も最後まで、お疲れ様でした！",
+        "zh": "2027 年也跟著每日新聞一步步邁向 N1 合格吧！今天辛苦了！",
+        "tone": "warm",
+        "rateOffset": 0.01,
+        "pitchOffset": 0.04,
+        "pauseAfterMs": 850
       }
     ]
   };
@@ -1333,6 +1783,7 @@
   const btnDownloadHtml = document.getElementById("btnDownloadHtml");
   const btnRecordWebm = document.getElementById("btnRecordWebm");
   const grammarGrid = document.getElementById("grammarGrid");
+  const vocabGrid = document.getElementById("vocabGrid");
   const transcriptList = document.getElementById("transcriptList");
   const speedBtns = Array.from(document.querySelectorAll(".speed-btn"));
 
@@ -1815,6 +2266,26 @@
       grammarGrid.appendChild(card);
     });
 
+    if (vocabGrid && Array.isArray(SCRIPT_DATA.vocab)) {
+      vocabGrid.innerHTML = "";
+      SCRIPT_DATA.vocab.forEach(function (v) {
+        const card = document.createElement("div");
+        card.className = "v-card";
+        let ctxHtml = escapeHtml(v.ctx || "");
+        if (v.key && v.ctx && v.ctx.includes(v.key)) {
+          ctxHtml = escapeHtml(v.ctx).replace(escapeHtml(v.key), "<mark>" + escapeHtml(v.key) + "</mark>");
+        }
+        card.innerHTML =
+          '<div class="v-head">' +
+            '<span class="v-word">' + escapeHtml(v.word) + '</span>' +
+            '<span class="v-read">' + escapeHtml(v.read) + '</span>' +
+          '</div>' +
+          '<div class="v-zh">' + escapeHtml(v.zh) + '</div>' +
+          '<div class="v-ctx">' + ctxHtml + '</div>';
+        vocabGrid.appendChild(card);
+      });
+    }
+
     transcriptList.innerHTML = "";
     CUES.forEach(function (cue, idx) {
       const row = document.createElement("button");
@@ -2015,7 +2486,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "jlpt-n1-lecture-20261230.html";
+    a.download = "jlpt-n1-lecture-20270101.html";
     document.body.appendChild(a);
     a.click();
     setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 1000);
@@ -2061,7 +2532,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "jlpt-n1-lecture-20261230.webm";
+      a.download = "jlpt-n1-lecture-20270101.webm";
       document.body.appendChild(a);
       a.click();
       setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 1500);
@@ -2258,7 +2729,7 @@
     }
   }
 
-  // Bespoke animated visual diagram badge for each Kanji (踏 / 背 / 可 / 為)
+  // Bespoke animated visual diagram badge for each Kanji (留 / 唯 / 相 / 引)
   function drawKanjiDiagramBadge(kanji, x, y, w, h, enterProg, now) {
     if (!kanji || enterProg <= 0) return;
     ctx.save();
@@ -2279,163 +2750,141 @@
 
     let caption = "";
 
-    if (kanji === "踏") {
-      caption = "事実を足場にして判断へ";
-      // Solid foundation slab
-      roundRectPath(cx - 72, cy + 16, 144, 14, 5);
-      ctx.fillStyle = PAL.indigo;
+    if (kanji === "留") {
+      caption = "枠に留まらず外へ広がる";
+      // Inner boundary box that ripples outward into wider ring
+      roundRectPath(cx - 26, cy - 20, 52, 40, 8);
+      ctx.fillStyle = "rgba(27, 42, 74, 0.12)";
       ctx.fill();
-
-      // Firm stepping block descending onto slab
-      const stepY = cy - 22 + 22 * anim;
-      roundRectPath(cx - 48, stepY, 54, 16, 5);
-      ctx.fillStyle = PAL.vermilion;
-      ctx.fill();
-
-      // Ground ripple highlight
-      ctx.strokeStyle = "rgba(200, 62, 55, " + (0.28 + 0.35 * pulse).toFixed(2) + ")";
       ctx.lineWidth = 2;
-      ctx.beginPath();
-      ctx.moveTo(cx - 60, cy + 12);
-      ctx.lineTo(cx + 16, cy + 12);
+      ctx.strokeStyle = PAL.indigo;
       ctx.stroke();
 
-      // Launching upward judgment arrow from foundation
-      const tipY = cy + 14 - 48 * anim;
-      ctx.strokeStyle = PAL.teal;
-      ctx.lineWidth = 3.5;
-      ctx.lineCap = "round";
-      ctx.beginPath();
-      ctx.moveTo(cx + 34, cy + 14);
-      ctx.lineTo(cx + 34, tipY);
-      ctx.stroke();
-      if (anim > 0.65) {
-        ctx.beginPath();
-        ctx.moveTo(cx + 26, tipY + 9);
-        ctx.lineTo(cx + 34, tipY);
-        ctx.lineTo(cx + 42, tipY + 9);
-        ctx.stroke();
-      }
-      ctx.beginPath();
-      ctx.arc(cx + 34, tipY - 4, 4.5 + pulse * 1.1, 0, Math.PI * 2);
-      ctx.fillStyle = PAL.teal;
-      ctx.fill();
-    } else if (kanji === "背") {
-      caption = "裏側に広がる大きな潮流";
-      // Broad layered backdrop arcs expanding behind foreground bar
-      const backScale = 0.72 + 0.28 * anim;
-      ctx.save();
-      ctx.translate(cx - 10, cy + 28);
-      ctx.scale(backScale, backScale);
-      ctx.beginPath();
-      ctx.arc(0, 0, 64, Math.PI, 0, false);
-      ctx.closePath();
-      ctx.fillStyle = "rgba(27, 42, 74, 0.08)";
-      ctx.fill();
-      ctx.beginPath();
-      ctx.arc(-8, 0, 44, Math.PI, 0, false);
-      ctx.closePath();
-      ctx.fillStyle = "rgba(30, 107, 100, 0.12)";
-      ctx.fill();
-      ctx.restore();
-
-      // Dashed influence waves from backdrop to foreground
-      ctx.setLineDash([4, 4]);
-      ctx.strokeStyle = "rgba(30, 107, 100, " + (0.4 + 0.4 * pulse).toFixed(2) + ")";
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-      ctx.moveTo(cx - 56, cy - 16);
-      ctx.lineTo(cx + 26, cy - 4);
-      ctx.moveTo(cx - 48, cy + 4);
-      ctx.lineTo(cx + 26, cy + 12);
+      // Expanding outer dashed frame + 4 outward arrows
+      const spread = 18 * anim;
+      ctx.setLineDash([5, 4]);
+      roundRectPath(cx - 48 - spread * 0.6, cy - 30 - spread * 0.25, 96 + spread * 1.2, 60 + spread * 0.5, 12);
+      ctx.strokeStyle = "rgba(200, 62, 55, " + (0.45 + 0.4 * pulse).toFixed(2) + ")";
+      ctx.lineWidth = 2.4;
       ctx.stroke();
       ctx.setLineDash([]);
 
-      // Rising foreground result pillar
-      const barH = 54 * anim;
-      roundRectPath(cx + 28, cy + 28 - barH, 30, barH, 6);
+      // Left & right breakout arrows
+      ctx.strokeStyle = PAL.teal;
+      ctx.lineWidth = 3.2;
+      ctx.lineCap = "round";
+      [1, -1].forEach(function (dir) {
+        const sx = cx + dir * 24;
+        const ex = cx + dir * (24 + 44 * anim);
+        ctx.beginPath();
+        ctx.moveTo(sx, cy);
+        ctx.lineTo(ex, cy);
+        ctx.stroke();
+        if (anim > 0.6) {
+          ctx.beginPath();
+          ctx.moveTo(ex - dir * 8, cy - 7);
+          ctx.lineTo(ex, cy);
+          ctx.lineTo(ex - dir * 8, cy + 7);
+          ctx.stroke();
+        }
+      });
+    } else if (kanji === "唯") {
+      caption = "AだけでなくBも並列追加";
+      // Parallel dual cards A & B linked by a crisp "+" badge
+      const slide = 14 * (1 - anim);
+      roundRectPath(cx - 72, cy - 22 - slide, 54, 44, 10);
+      ctx.fillStyle = PAL.indigo;
+      ctx.fill();
+      ctx.font = "800 18px " + FONT_SANS;
+      ctx.fillStyle = "#FFFDF9";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("A", cx - 45, cy - slide);
+
+      roundRectPath(cx + 18, cy - 22 + slide, 54, 44, 10);
       ctx.fillStyle = PAL.vermilion;
       ctx.fill();
-      ctx.beginPath();
-      ctx.arc(cx + 43, cy + 28 - barH - 8, 5.5, 0, Math.PI * 2);
-      ctx.fillStyle = PAL.indigo;
-      ctx.fill();
-    } else if (kanji === "可") {
-      caption = "目指すべき妥当な目的へ";
-      // Starting subject node (left)
-      ctx.beginPath();
-      ctx.arc(cx - 58, cy, 13, 0, Math.PI * 2);
-      ctx.fillStyle = PAL.indigo;
-      ctx.fill();
+      ctx.fillStyle = "#FFFDF9";
+      ctx.fillText("B", cx + 45, cy + slide);
 
-      // Straight rational trajectory arrow
-      const arrEnd = cx - 42 + 78 * anim;
-      ctx.strokeStyle = PAL.indigo;
-      ctx.lineWidth = 3.4;
+      // Center plus badge
+      ctx.beginPath();
+      ctx.arc(cx, cy, 13 + pulse * 1.5, 0, Math.PI * 2);
+      ctx.fillStyle = PAL.teal;
+      ctx.fill();
+      ctx.strokeStyle = "#FFFDF9";
+      ctx.lineWidth = 2.6;
       ctx.lineCap = "round";
       ctx.beginPath();
-      ctx.moveTo(cx - 42, cy);
-      ctx.lineTo(arrEnd, cy);
+      ctx.moveTo(cx - 5, cy);
+      ctx.lineTo(cx + 5, cy);
+      ctx.moveTo(cx, cy - 5);
+      ctx.lineTo(cx, cy + 5);
       ctx.stroke();
-      if (anim > 0.65) {
-        ctx.beginPath();
-        ctx.moveTo(arrEnd - 9, cy - 7);
-        ctx.lineTo(arrEnd, cy);
-        ctx.lineTo(arrEnd - 9, cy + 7);
-        ctx.stroke();
-      }
-
-      // Target approval ring with check mark
+    } else if (kanji === "相") {
+      caption = "二要因が掛け合わさり増幅";
+      // Two converging orbital circles intersecting into amplified vermilion burst
+      const offset = 36 - 16 * anim;
       ctx.beginPath();
-      ctx.arc(cx + 54, cy, 22 + pulse * 2.2, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(30, 107, 100, 0.12)";
+      ctx.arc(cx - offset, cy, 28, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(27, 42, 74, 0.18)";
       ctx.fill();
-      ctx.lineWidth = 2.6;
+      ctx.lineWidth = 2.4;
+      ctx.strokeStyle = PAL.indigo;
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(cx + offset, cy, 28, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(30, 107, 100, 0.18)";
+      ctx.fill();
+      ctx.lineWidth = 2.4;
       ctx.strokeStyle = PAL.teal;
       ctx.stroke();
 
-      ctx.strokeStyle = PAL.vermilion;
-      ctx.lineWidth = 3.2;
-      ctx.lineCap = "round";
-      ctx.lineJoin = "round";
+      // Amplified core synergy glow
       ctx.beginPath();
-      ctx.moveTo(cx + 45, cy + 1);
-      ctx.lineTo(cx + 52, cy + 8);
-      ctx.lineTo(cx + 64, cy - 7);
-      ctx.stroke();
-    } else if (kanji === "為") {
-      caption = "力を注ぎ成し遂げる覚悟";
-      // Three converging effort strokes into bold goal seal
-      const tx = cx + 44, ty = cy;
-      const sx = cx - 68;
-      [-26, 0, 26].forEach(function (oy) {
-        const ex = sx + (tx - sx - 20) * anim;
-        const ey = (cy + oy) + (ty - (cy + oy)) * anim;
-        ctx.strokeStyle = oy === 0 ? PAL.vermilion : PAL.indigo;
-        ctx.lineWidth = oy === 0 ? 3.8 : 2.8;
-        ctx.lineCap = "round";
-        ctx.beginPath();
-        ctx.moveTo(sx, cy + oy);
-        ctx.lineTo(ex, ey);
-        ctx.stroke();
-      });
-
-      // Goal seal pulsing strongly
-      ctx.beginPath();
-      ctx.arc(tx, ty, 24 + pulse * 3, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(200, 62, 55, 0.12)";
-      ctx.fill();
-      ctx.lineWidth = 2.8;
-      ctx.strokeStyle = PAL.vermilion;
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.arc(tx, ty, 14, 0, Math.PI * 2);
+      ctx.arc(cx, cy, 10 + 5 * anim + pulse * 2.5, 0, Math.PI * 2);
       ctx.fillStyle = PAL.vermilion;
       ctx.fill();
       ctx.beginPath();
-      ctx.arc(tx, ty, 5, 0, Math.PI * 2);
+      ctx.arc(cx, cy, 4.5, 0, Math.PI * 2);
       ctx.fillStyle = "#FFFDF9";
+      ctx.fill();
+    } else if (kanji === "引") {
+      caption = "正反対の落差を鮮明に対比";
+      // Split divider with low left bar (23%) vs tall right bar (75%)
+      ctx.strokeStyle = "rgba(82, 96, 122, 0.35)";
+      ctx.setLineDash([4, 4]);
+      ctx.lineWidth = 1.8;
+      ctx.beginPath();
+      ctx.moveTo(cx, cy - 30);
+      ctx.lineTo(cx, cy + 28);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Left low bar
+      const lh = 18 * anim;
+      roundRectPath(cx - 56, cy + 26 - lh, 34, lh, 6);
+      ctx.fillStyle = PAL.slate;
+      ctx.fill();
+
+      // Right surging bar
+      const rh = 56 * anim;
+      roundRectPath(cx + 22, cy + 26 - rh, 34, rh, 6);
+      ctx.fillStyle = PAL.vermilion;
+      ctx.fill();
+
+      // Contrast indicator arc
+      ctx.strokeStyle = PAL.teal;
+      ctx.lineWidth = 2.6;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(cx - 39, cy + 26 - lh - 6);
+      ctx.quadraticCurveTo(cx, cy - 26, cx + 39, cy + 26 - rh - 6);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(cx + 39, cy + 26 - rh - 6, 4 + pulse * 1.2, 0, Math.PI * 2);
+      ctx.fillStyle = PAL.teal;
       ctx.fill();
     }
 
@@ -2635,10 +3084,10 @@
       ctx.fillText("今日学ぶ4つのN1文法（漢字一字のイメージ）", 84, 318);
 
       const items = [
-        { k: "踏", g: "〜を踏まえ", sub: "判断の土台", tag: "01" },
-        { k: "背", g: "〜を背景に", sub: "大きな潮流", tag: "02" },
-        { k: "可", g: "〜べく", sub: "実務的目的", tag: "03" },
-        { k: "為", g: "〜んがため", sub: "覚悟の目的", tag: "04" }
+        { k: "留", g: "〜にとどまらず", sub: "枠を越えて拡大", tag: "01" },
+        { k: "唯", g: "〜のみならず", sub: "格調高く並列", tag: "02" },
+        { k: "相", g: "〜と相まって", sub: "相乗効果", tag: "03" },
+        { k: "引", g: "〜にひきかえ", sub: "鮮明な対比", tag: "04" }
       ];
       const cardW = 263, gap = 20, startX = 84, y = 356, cardH = 186;
       items.forEach(function (it, i) {
@@ -2672,11 +3121,11 @@
         ctx.textAlign = "left";
         ctx.font = "800 22px " + FONT_SANS;
         ctx.fillStyle = PAL.indigo;
-        ctx.fillText(it.g, x + 114, y + 84);
+        ctx.fillText(it.g, x + 114, y + 84, cardW - 126);
 
         ctx.font = "600 15px " + FONT_SANS;
         ctx.fillStyle = PAL.slate;
-        ctx.fillText(it.sub, x + 114, y + 116);
+        ctx.fillText(it.sub, x + 114, y + 116, cardW - 126);
 
         ctx.restore();
       });
@@ -2770,7 +3219,7 @@
       const gW = ctx.measureText(cue.grammar).width;
       ctx.font = "600 19px " + FONT_SANS;
       ctx.fillStyle = PAL.slate;
-      ctx.fillText("（" + cue.reading + "）", rx + 36 + gW, gy + 36);
+      ctx.fillText("（" + cue.reading + "）", rx + 36 + gW, gy + 36, Math.max(120, rw - 56 - gW));
 
       if (cue.conn) {
         ctx.font = "700 16.5px " + FONT_SANS;
@@ -2911,7 +3360,7 @@
       ctx.fillStyle = PAL.slate;
       ctx.fillText(cue.nuance, W / 2, cy + 294);
 
-      const minis = ["踏", "背", "可", "為"];
+      const minis = ["留", "唯", "相", "引"];
       minis.forEach(function (mk, mi) {
         const mx = W / 2 - 126 + mi * 84;
         const my = cy + 356;
